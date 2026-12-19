@@ -1,18 +1,13 @@
 {
  "version": "5.0.0",
- "build": "13461600",
- "channel": "PTU",
+ "build": "13468618",
+ "channel": "LIVE",
  "format": 7,
  "sources": {
-  "scmdb/PTU": {
-   "version": "5.0.0",
-   "build": "13461600",
-   "id": "5.0.0-ptu.13461600"
-  },
   "scmdb/LIVE": {
-   "version": "4.10.3",
-   "build": "13220821",
-   "id": "4.10.3-live.13220821"
+   "version": "5.0.0",
+   "build": "13468618",
+   "id": "5.0.0-live.13468618"
   },
   "scunpacked/LIVE": {
    "version": "4.10.3",
