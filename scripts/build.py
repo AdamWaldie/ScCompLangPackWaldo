@@ -417,14 +417,35 @@ def load_ui_keys(stock_path: Path) -> tuple[list[str], dict[str, str]]:
     return gd.get("ui_keys") or [], gd.get("ui_desc_keys") or {}
 
 
+# Internal system/body codes found in place-name keys, matched per word, case-insensitive.
+PLACE_WORDS = {
+    "stanton1": "Hurston", "stanton2": "Crusader", "stanton3": "ArcCorp", "stanton4": "microTech",
+    "stanton1a": "Arial", "stanton1b": "Aberdeen", "stanton1c": "Magda", "stanton1d": "Ita",
+    "stanton2a": "Cellin", "stanton2b": "Daymar", "stanton2c": "Yela",
+    "stanton3a": "Lyria", "stanton3b": "Wala",
+    "stanton4a": "Calliope", "stanton4b": "Clio", "stanton4c": "Euterpe",
+    "delamar": "Levski",
+}
+KEEP_UPPER_WORDS = {"QT", "LZ", "UEE", "ASD", "CFP", "ATC", "NPC", "HUD", "SCU"}
+
+
 def ui_key_text(key: str) -> str:
     """'item_TypeUtilityTurret' -> 'Utility Turret', 'item_TypeFPS_Deployable' -> 'Deployable',
-    'CFP_EliminateAll_Rockcracker_title_001' -> 'CFP Eliminate All Rockcracker'."""
+    'CFP_EliminateAll_Rockcracker_title_001' -> 'CFP Eliminate All Rockcracker',
+    'QT_Beacon_Delamar_LZ_01' -> 'QT Beacon Levski LZ'. Internal system and body codes become the
+    place names players know ('Stanton1' -> 'Hurston', 'Delamar' -> 'Levski')."""
     name = UI_KEY_SUFFIX_RE.sub("", UI_KEY_PREFIX_RE.sub("", key)) or key
-    name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
-    words = [w for w in re.split(r"[_\s]+", name) if w]
+    words: list[str] = []
+    for part in (p for p in re.split(r"[_\s]+", name) if p):
+        if part.lower() in PLACE_WORDS:  # whole place names are kept as written ('microTech')
+            words.append(PLACE_WORDS[part.lower()])
+            continue
+        split = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])|(?<=[A-Za-z])(?=\d)", " ", part)
+        words.extend(split.split())
     words = [w for w in words if w.upper() not in ("CHAR", "FPS") and not w.isdigit()] or words
-    return " ".join(w[:1].upper() + w[1:] for w in words) or key
+    return " ".join(w if w in PLACE_WORDS.values() else
+                    w.upper() if w.upper() in KEEP_UPPER_WORDS else w[:1].upper() + w[1:]
+                    for w in words) or key
 
 
 def add_missing_items(ini: IniFile, added: list[str]) -> None:
