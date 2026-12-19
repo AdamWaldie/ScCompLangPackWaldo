@@ -6,7 +6,7 @@ name: Build installer
 on:
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**", "user.cfg", "requirements.txt", ".github/workflows/installer.yml"]
+    paths: ["data/**", "scripts/**", "user.cfg", "requirements.txt", "tests/installer_e2e.py", ".github/workflows/installer.yml"]
   workflow_dispatch:
 
 permissions:
@@ -37,9 +37,12 @@ jobs:
             --add-data "data;data" --add-data "user.cfg;." \
             scripts/install_pack.py
 
-      - name: Smoke test
+      # Runs the built exe the way a player would, on a fake install holding a real zstd Data.p4k:
+      # it must build, install, back up, merge user.cfg and uninstall, with the bundled data applied.
+      # A failure stops the job before anything is published.
+      - name: End-to-end test of the exe
         shell: bash
-        run: ./dist/ScCompLangPackWaldo.exe --help | head -5
+        run: python tests/installer_e2e.py -- ./dist/ScCompLangPackWaldo.exe
 
       - name: Publish to the installer release
         shell: bash
