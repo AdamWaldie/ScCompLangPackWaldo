@@ -1,7 +1,7 @@
 {
-  "version": "4.10.3",
-  "build": "13165946",
-  "branch": "sc-alpha-4.10.3_live_13165946",
+  "version": "5.0.0",
+  "build": "13468618",
+  "branch": "sc-alpha-5.0.0_live_13468618",
   "source": "Dymerz/StarCitizen-Localization",
-  "source_sha": "e46418bd83ce38b799c70856d255dd96ab5fe3c3"
+  "source_sha": "76dee205b83b4f6ba520f7e5b9677044d06ef09c"
 }

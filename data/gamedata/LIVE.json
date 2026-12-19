@@ -1,9 +1,14 @@
 {
- "version": "4.10.3",
- "build": "13220821",
- "channel": "LIVE",
+ "version": "5.0.0",
+ "build": "13461600",
+ "channel": "PTU",
  "format": 7,
  "sources": {
+  "scmdb/PTU": {
+   "version": "5.0.0",
+   "build": "13461600",
+   "id": "5.0.0-ptu.13461600"
+  },
   "scmdb/LIVE": {
    "version": "4.10.3",
    "build": "13220821",
@@ -18,6 +23,11 @@
    "version": "4.10.3",
    "build": "13165946",
    "id": "4.10.3-live.13165946"
+  },
+  "fleetyards/PTU": {
+   "version": "5.0.0",
+   "build": "13459838",
+   "id": "5.0.0-ptu.13459838"
   }
  },
  "titles": {
@@ -39,16 +49,18 @@
   },
   "Adagio_Industrial_Component_Salvage_Levski_H_Title_001": {
    "bp": 1,
-   "total": 1,
+   "total": 2,
    "rep": [
-    150
+    150,
+    400
    ]
   },
   "Adagio_Industrial_Component_Salvage_Levski_M_Title_001": {
    "bp": 2,
-   "total": 2,
+   "total": 3,
    "rep": [
-    100
+    100,
+    175
    ]
   },
   "Adagio_Industrial_Component_Salvage_Pyro_E_Title_001": {
@@ -95,35 +107,37 @@
   },
   "Adagio_Industrial_Component_Salvage_Universal_E_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 14,
    "rep": [
     100
    ]
   },
   "Adagio_Industrial_Component_Salvage_Universal_H_Title_001": {
    "bp": 3,
-   "total": 3,
+   "total": 4,
    "rep": [
-    150
+    150,
+    400
    ]
   },
   "Adagio_Industrial_Component_Salvage_Universal_M_Title_001": {
    "bp": 8,
-   "total": 8,
+   "total": 9,
    "rep": [
-    100
+    100,
+    175
    ]
   },
   "Adagio_Industrial_Salvage_Universal_E_Title_001": {
    "bp": 3,
-   "total": 3,
+   "total": 4,
    "rep": [
     100
    ]
   },
   "Adagio_Industrial_Salvage_Universal_E_Title_002": {
    "bp": 3,
-   "total": 3,
+   "total": 4,
    "rep": [
     100
    ]
@@ -137,51 +151,170 @@
   },
   "Adagio_Industrial_Salvage_Universal_M_Title_001": {
    "bp": 7,
-   "total": 7,
+   "total": 9,
+   "rep": [
+    100,
+    175
+   ]
+  },
+  "Adagio_LawfulSalvage_BuyInHuge_H_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    400
+   ]
+  },
+  "Adagio_LawfulSalvage_BuyInLarge_M_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_LawfulSalvage_BuyInSmall_E_Title_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    50,
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Cooler_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Cooler_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_RecoverComponent_Cooler_M_Title_001": {
+   "bp": 0,
+   "total": 1,
    "rep": [
     100
    ]
   },
-  "BHG_Certification_Easy_Title": {
+  "Adagio_RecoverComponent_Powerplant_E_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 1,
    "rep": [
     50
+   ]
+  },
+  "Adagio_RecoverComponent_Powerplant_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_RecoverComponent_Powerplant_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Quantum_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Quantum_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_RecoverComponent_Quantum_M_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Shield_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Shield_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_RecoverComponent_Shield_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_ResourceGathering_SmallList_VE_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    50
+   ]
+  },
+  "BHG_Certification_Easy_Title": {
+   "bp": 0,
+   "total": 11,
+   "rep": [
+    50,
+    100
    ]
   },
   "BHG_Certification_Hard_Title": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    400
    ]
   },
   "BHG_Certification_Medium_Title": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    175
    ]
   },
   "BHG_Certification_Super_Title": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    425
    ]
   },
   "BHG_Certification_VeryEasy_Title": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
     50
    ]
   },
   "BHG_Certification_VeryHard_Title": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    425
    ]
   },
   "BHG_ShipWaveAttack_DrawOutBoss_H_Title_001": {
@@ -344,23 +477,17 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_02_title": {
    "bp": 1,
    "total": 1,
-   "rep": [
-    200
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_03_title": {
    "bp": 1,
    "total": 1,
-   "rep": [
-    200
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_04_title": {
    "bp": 1,
@@ -368,7 +495,7 @@
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_05_title": {
    "bp": 1,
@@ -376,7 +503,7 @@
    "rep": [
     400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_06_title": {
    "bp": 1,
@@ -384,7 +511,7 @@
    "rep": [
     600
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_Golem_title": {
    "bp": 0,
@@ -475,6 +602,83 @@
    "total": 5,
    "rep": [
     250
+   ]
+  },
+  "CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "CFP_Delivery_Outpost_Multi_title_001": {
@@ -582,7 +786,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_CrimBase_XT_VH_title_001": {
    "bp": 0,
@@ -628,7 +832,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_SecurityPatrol_E_Title_001": {
    "bp": 0,
@@ -700,6 +904,13 @@
     100
    ]
   },
+  "Cornerstone_DownloadData_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
   "Covalex_Delivery_Nyx_Medium_Title_001": {
    "bp": 0,
    "total": 4,
@@ -735,11 +946,130 @@
     150
    ]
   },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
+   ]
+  },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_Title": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_L_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_Title": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_L_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    425
+   ]
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_Title": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
   "Covalex_HaulCargo_AToB_Intro_title": {
    "bp": 0,
    "total": 6,
    "rep": [
     50,
+    100
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_Title": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
     100
    ]
   },
@@ -896,6 +1226,13 @@
     100
    ]
   },
+  "EckhartSecurity_ChainLocate_KillSingle_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
   "EckhartSecurity_Defend_E_Title_001": {
    "bp": 0,
    "total": 4,
@@ -947,7 +1284,7 @@
   },
   "EckhartSecurity_EliminateAll_DC_Title_001": {
    "bp": 0,
-   "total": 4,
+   "total": 1,
    "rep": [
     500
    ]
@@ -968,7 +1305,7 @@
   },
   "EckhartSecurity_EliminateBoss_DC_Title_001": {
    "bp": 2,
-   "total": 3,
+   "total": 2,
    "rep": [
     500
    ]
@@ -978,6 +1315,84 @@
    "total": 3,
    "rep": [
     500
+   ]
+  },
+  "EckhartSecurity_KillMultiple_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_KillMultiple_M_Title_001": {
+   "bp": 2,
+   "total": 2,
+   "rep": [
+    175,
+    400
+   ]
+  },
+  "EckhartSecurity_KillSingle_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "EckhartSecurity_KillSingle_Locked_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "EckhartSecurity_KillSingle_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "EckhartSecurity_KillSingle_VE_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_Locked_H_Title_001": {
+   "bp": 2,
+   "total": 2,
+   "rep": [
+    400
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_VE_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_VH_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
    ]
   },
   "EckhartSecurity_Mercenary_Intro_Title_001": {
@@ -999,6 +1414,42 @@
    "total": 2,
    "rep": [
     500
+   ],
+   "asof": "5.0.0 PTU"
+  },
+  "EckhartSecurity_MultiEliminateAll_S_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_MultiEliminateAll_S_Title_003": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "EckhartSecurity_MultiEliminateAll_VE_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "EckhartSecurity_MultiLocate_KillMultiple_S_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "EckhartSecurity_MultiLocate_KillSingle_E_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "EckhartSecurity_RecoverCargo_Easy_Title": {
@@ -1048,42 +1499,48 @@
    "total": 1,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_H_title": {
    "bp": 1,
    "total": 1,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_M_title": {
    "bp": 1,
    "total": 1,
    "rep": [
     150
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_S_title": {
    "bp": 1,
    "total": 1,
    "rep": [
     300
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_VE_title": {
    "bp": 1,
    "total": 1,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_VH_title": {
    "bp": 1,
    "total": 1,
    "rep": [
     250
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_ShipAmbush_E_title": {
    "bp": 2,
@@ -1139,6 +1596,70 @@
    "total": 4,
    "rep": [
     100
+   ]
+  },
+  "FTL_Courier_Nyx_LocalSupplies_Rank1_Title_001": {
+   "bp": 2,
+   "total": 2,
+   "rep": [
+    50
+   ]
+  },
+  "FTL_Courier_Nyx_LocalSupplies_Rank1_Title_002": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    100,
+    175
+   ]
+  },
+  "FTL_Courier_Nyx_MiningSupplies_Rank1_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "FTL_Courier_Nyx_MiningSupplies_Rank1_Title_002": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    175
+   ]
+  },
+  "FTL_Courier_Nyx_MultiDeliveryReverse_Rank2_Title_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ]
+  },
+  "FTL_Courier_Nyx_MultiDelivery_Rank1_Title_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    100,
+    175,
+    400
+   ]
+  },
+  "FTL_Courier_Nyx_MultiPickupDelivery_Rank2_Title_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ]
+  },
+  "FTL_Courier_Nyx_RoundTheWorld_Rank2_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
    ]
   },
   "FTL_Courier_Stanton_Easy_Title_001": {
@@ -1211,7 +1732,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Firesale_CFP_Title_LargeDonation": {
    "bp": 0,
@@ -1220,7 +1741,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Firesale_CFP_Title_MediumDonation": {
    "bp": 0,
@@ -1229,7 +1750,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Title_01": {
    "bp": 0,
@@ -1238,7 +1759,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Title_LargeDonation": {
    "bp": 0,
@@ -1247,7 +1768,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Title_MediumDonation": {
    "bp": 0,
@@ -1256,7 +1777,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendDestructibleEntites_E_Title_001": {
    "bp": 4,
@@ -1343,47 +1864,53 @@
    ]
   },
   "Foxwell_DefendLocation_E_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_H_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_M_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     150
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_S_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     300,
     16000
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_VE_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_VH_Title_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "rep": [
     250
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_EliminateAll_Allies_title_001": {
    "bp": 4,
@@ -1573,25 +2100,28 @@
    ]
   },
   "Foxwell_bombingrun_E_title_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_H_title_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_M_title_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "rep": [
     150
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_S_title_001": {
    "bp": 4,
@@ -1608,11 +2138,12 @@
    ]
   },
   "Foxwell_bombingrun_VH_title_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "rep": [
     250
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_destroyprobe_M_name_001": {
    "bp": 4,
@@ -1798,45 +2329,51 @@
   },
   "Headhunters_DefendLocation_E_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_H_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_M_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     150
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_S_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     300
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_VE_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_VH_Title_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     250
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_Delivery_Outpost_Multi_title_001": {
    "bp": 0,
@@ -1881,7 +2418,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_CrimBase_H_title_001": {
    "bp": 0,
@@ -1889,7 +2426,7 @@
    "rep": [
     1200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_CrimBase_XT_VH_title_001": {
    "bp": 0,
@@ -1897,7 +2434,7 @@
    "rep": [
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Intro_title_001": {
    "bp": 0,
@@ -1905,7 +2442,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Lagrange_E_title_001": {
    "bp": 0,
@@ -1913,7 +2450,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Lagrange_E_title_002": {
    "bp": 0,
@@ -1921,7 +2458,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_RegionLink_E_title_001": {
    "bp": 0,
@@ -1929,7 +2466,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_SabotageRelays_CFP_001_Title": {
    "bp": 0,
@@ -1951,7 +2488,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_SecurityPatrol_E_Title_001": {
    "bp": 0,
@@ -2037,27 +2574,27 @@
   },
   "Highpoint_KillAnimals_MultiType_H_title": {
    "bp": 0,
-   "total": 2,
+   "total": 1,
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_MultiType_M_title": {
    "bp": 0,
-   "total": 2,
+   "total": 1,
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_OneType_title": {
    "bp": 0,
-   "total": 3,
+   "total": 2,
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_rockcracker_title_E_001": {
    "bp": 1,
@@ -2183,6 +2720,113 @@
     250
    ]
   },
+  "Hockrow_DestroyItems_Generators_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DestroyItems_Generators_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_DestroyItems_Generators_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_EliminateAll_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_Locked_EliminateAll_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_Locked_EliminateAll_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_Multiple_Locked_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_Multiple_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_DestroyItems_Servers_Title_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ]
+  },
+  "Hockrow_DownloadMultiple_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DownloadMultiple_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_DownloadSingle_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DownloadSingle_Locked_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_DownloadSingle_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_DownloadSingle_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
   "Hockrow_FacilityDelve_P2M1_Repeat_title": {
    "bp": 4,
    "total": 4
@@ -2202,6 +2846,70 @@
   "Hockrow_FacilityDelve_P3M1_title": {
    "bp": 4,
    "total": 8
+  },
+  "Hockrow_MissingPerson_Title_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_RecoverItem_Multiple_M_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_RecoverItem_Multiple_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_RecoverSingle_H_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_RecoverSingle_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_RecoverSingle_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ]
+  },
+  "Hockrow_UploadSingle_H_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_UploadSingle_Locked_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Hockrow_UploadSingle_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    175
+   ]
   },
   "Hockrow_searchbody_space_E_Title_001": {
    "bp": 0,
@@ -2458,7 +3166,8 @@
    "total": 1,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Intersec_TSG_BombRun_Solo_Title_001": {
    "bp": 1,
@@ -2486,6 +3195,111 @@
    "total": 1,
    "rep": [
     100
+   ]
+  },
+  "LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Title": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Title": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    50
+   ]
+  },
+  "LingFamilyHauling_Delivery_Nyx_SmallOreDelivery_Title": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamilyHauling_HaulCargo_1to5_SmallBitsReverse_Title": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamilyHauling_HaulCargo_1to5_SmallBits_Title": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamily_Delivery_Nyx_MiningGoodsNeeded_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "LingFamily_Delivery_Nyx_MiningGoodsNeeded_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "LingFamily_Delivery_Nyx_RelocatePersonalEffects_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "LingFamily_Delivery_Nyx_RelocatePersonalEffects_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamily_Delivery_Nyx_SmallOreDelivery_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "LingFamily_Delivery_Nyx_SmallOreDelivery_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "LingFamily_HaulCargo_1to5_SmallBitsReverse_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "LingFamily_HaulCargo_1to5_SmallBitsReverse_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "LingFamily_HaulCargo_1to5_SmallBits_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "LingFamily_HaulCargo_1to5_SmallBits_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "LingFamily_HaulCargo_AToB_Intro_title": {
@@ -2558,7 +3372,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Title_LargeDonation": {
    "bp": 0,
@@ -2567,7 +3381,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Title_MediumDonation": {
    "bp": 0,
@@ -2576,7 +3390,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Title_01": {
    "bp": 0,
@@ -2585,7 +3399,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Title_LargeDonation": {
    "bp": 0,
@@ -2594,7 +3408,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Title_MediumDonation": {
    "bp": 0,
@@ -2603,7 +3417,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Title": {
    "bp": 0,
@@ -2612,7 +3426,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Title_Large": {
    "bp": 0,
@@ -2621,7 +3435,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Title_Medium": {
    "bp": 0,
@@ -2630,7 +3444,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Title": {
    "bp": 0,
@@ -2639,7 +3453,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Title_LargeDontation": {
    "bp": 0,
@@ -2648,7 +3462,7 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Title_MediumDonation": {
    "bp": 0,
@@ -2657,13 +3471,104 @@
     400,
     2400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Northrock_Bounty_OLP_Boss_H_title_001": {
    "bp": 0,
    "total": 1,
    "rep": [
     150
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Hostiles_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Hostiles_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Gas_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_EL_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_EL_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_M_Title_001": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_L_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_M_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_RecoverCargo_Hostiles_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "ORS_Construct_Large_Title": {
@@ -2699,9 +3604,10 @@
    ]
   },
   "RAIN_collectresources_multiple_GEN_name_01": {
-   "bp": 2,
-   "total": 12,
+   "bp": 3,
+   "total": 17,
    "rep": [
+    50,
     100,
     200
    ]
@@ -2723,9 +3629,17 @@
   },
   "RAIN_intro_name_01": {
    "bp": 0,
+   "total": 2,
+   "rep": [
+    50,
+    100
+   ]
+  },
+  "RedWind_Courier_Nyx_SmallDelivery_Title": {
+   "bp": 0,
    "total": 1,
    "rep": [
-    100
+    175
    ]
   },
   "RedWind_HaulCargo_AToB_ASD_title": {
@@ -2814,6 +3728,30 @@
     200
    ]
   },
+  "RedWind_RecoverHaul_Nyx_1x16_E_Title_001": {
+   "bp": 1,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ]
+  },
+  "RedWind_RecoverHaul_Nyx_1x24_E_Title_001": {
+   "bp": 1,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ]
+  },
+  "RedWind_RecoverHaul_Nyx_1x32_E_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ]
+  },
   "RedWind_RecoverItem_E_Title_001": {
    "bp": 0,
    "total": 5,
@@ -2854,6 +3792,72 @@
    "total": 5,
    "rep": [
     250
+   ]
+  },
+  "RedWind_Recover_Nyx_1Box_VE_Title_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    100,
+    175
+   ]
+  },
+  "RedWind_Recover_Nyx_3Box_E_Title_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    100,
+    175,
+    400
+   ]
+  },
+  "Shubin_Industrial_FPSMine_Nyx_IntroQuantity_Apho_Hub_Title_001": {
+   "bp": 0,
+   "total": 5,
+   "rep": [
+    50,
+    100,
+    175
+   ]
+  },
+  "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Doliv_Hub_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    400,
+    425
+   ]
+  },
+  "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Hub_Title_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    175,
+    400
+   ]
+  },
+  "Shubin_Industrial_GVMine_Nyx_IntroQuantity_Glac_Hub_Title_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    50,
+    100,
+    175,
+    400
+   ]
+  },
+  "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Feyn_Hub_Title_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
+   ]
+  },
+  "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Hub_Title_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    400
    ]
   },
   "Shubin_Industrial_GroundVehicle_Nyx_VH_Interstellar_Title_001": {
@@ -3008,6 +4012,40 @@
    "total": 4,
    "rep": [
     200
+   ]
+  },
+  "Shubin_Industrial_SMine_Nyx_IntroQuantity_Alum_Hub_Title_001": {
+   "bp": 2,
+   "total": 11,
+   "rep": [
+    50,
+    100
+   ]
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_AlCopTinTia_Hub_Title_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    400
+   ]
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_Alum_Hub_Title_001": {
+   "bp": 2,
+   "total": 20,
+   "rep": [
+    100,
+    175,
+    400,
+    425
+   ]
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_Ice_Hub_Title_001": {
+   "bp": 0,
+   "total": 10,
+   "rep": [
+    100,
+    175,
+    400
    ]
   },
   "Shubin_Industrial_ShipMining_Nyx_E_Local_Title_001": {
@@ -3258,7 +4296,10 @@
   },
   "TheCollector_Recipes_Title_DrakeClipper": {
    "bp": 1,
-   "total": 1
+   "total": 1,
+   "rep": [
+    100
+   ]
   },
   "TheCollector_Recipes_Title_GMNI_LMG": {
    "bp": 1,
@@ -3286,6 +4327,20 @@
    "total": 1,
    "rep": [
     25
+   ]
+  },
+  "TheCollector_Recipes_Title_IroncladAssault": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    500
+   ]
+  },
+  "TheCollector_Recipes_Title_IroncladBase": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    500
    ]
   },
   "TheCollector_Recipes_Title_IrrArm": {
@@ -3334,6 +4389,13 @@
     10
    ]
   },
+  "TheCollector_Recipes_Title_Pitbull": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    20
+   ]
+  },
   "TheCollector_Recipes_Title_RedHunterArmor": {
    "bp": 0,
    "total": 1,
@@ -3362,11 +4424,25 @@
     25
    ]
   },
+  "TheCollector_Recipes_Title_Starlite": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    30
+   ]
+  },
   "TheCollector_Recipes_Title_SuperHeavyCombat": {
    "bp": 1,
    "total": 1,
    "rep": [
     10
+   ]
+  },
+  "TheCollector_Recipes_Title_Tiburon": {
+   "bp": 1,
+   "total": 1,
+   "rep": [
+    500
    ]
   },
   "TheCollector_Recipes_Title_VGLflightsuit": {
@@ -3623,8 +4699,8 @@
    ]
   },
   "UWC_Refueling_high_title_001": {
-   "bp": 10,
-   "total": 10,
+   "bp": 1,
+   "total": 1,
    "rep": [
     200
    ]
@@ -3642,7 +4718,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "UWC_Refueling_multiple_hard_title_001": {
    "bp": 56,
@@ -3660,11 +4736,12 @@
    ]
   },
   "UWC_Refuelling_BespokeCapital_Title": {
-   "bp": 6,
-   "total": 6,
+   "bp": 2,
+   "total": 2,
    "rep": [
     200
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Vaughn_EliminateSpecific_FPS_Rockcracker_title_001": {
    "bp": 3,
@@ -3679,7 +4756,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "bhg_bounty_title_ASD_Engineering_001": {
    "bp": 12,
@@ -3738,9 +4815,14 @@
    ]
   },
   "bhg_bounty_title_gen_001": {
-   "bp": 13,
-   "total": 69,
+   "bp": 19,
+   "total": 87,
    "rep": [
+    50,
+    100,
+    175,
+    400,
+    425,
     500,
     1000,
     2000,
@@ -3755,7 +4837,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_H_001": {
    "bp": 2,
@@ -3763,7 +4845,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_M_001": {
    "bp": 2,
@@ -3771,7 +4853,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_S_001": {
    "bp": 2,
@@ -3779,7 +4861,7 @@
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_VE_001": {
    "bp": 2,
@@ -3787,7 +4869,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_VH_001": {
    "bp": 2,
@@ -3795,7 +4877,7 @@
    "rep": [
     250
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_intro_001": {
    "bp": 2,
@@ -3803,7 +4885,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_ChainElimAll_1C_ElimSpec_GenAttack_E_title_001": {
    "bp": 1,
@@ -3892,9 +4974,7 @@
   "cfp_bombingrun_sabotage_generators_title_001": {
    "bp": 4,
    "total": 4,
-   "rep": [
-    300
-   ]
+   "asof": "5.0.0 PTU"
   },
   "cfp_bounty_title_HeadHunters_001": {
    "bp": 0,
@@ -4270,9 +5350,7 @@
   "cfp_sabotage_generators_VE_title_001": {
    "bp": 8,
    "total": 8,
-   "rep": [
-    25
-   ]
+   "asof": "5.0.0 PTU"
   },
   "cfp_sabotage_server_elimiatespecific_HH_title_001": {
    "bp": 1,
@@ -4482,22 +5560,22 @@
    ]
   },
   "foxwell_DefendShip_E_title_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "rep": [
     100
    ]
   },
   "foxwell_DefendShip_H_title_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "rep": [
     200
    ]
   },
   "foxwell_DefendShip_M_title_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "rep": [
     150
    ]
@@ -4578,7 +5656,7 @@
    "rep": [
     600
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_EliminateAll_Missing_Xenothreat_VH_title_001": {
    "bp": 0,
@@ -4586,7 +5664,7 @@
    "rep": [
     800
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_EliminateAll_XenoThreat_H_title_001": {
    "bp": 1,
@@ -4750,7 +5828,7 @@
    "rep": [
     3200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_bombingrun_VH_title_001": {
    "bp": 0,
@@ -4765,7 +5843,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_bombingrun_multi_E_CFP_title_001": {
    "bp": 0,
@@ -4773,7 +5851,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_bombingrun_sabotage_servers_VH_title_001": {
    "bp": 0,
@@ -4781,7 +5859,7 @@
    "rep": [
     3200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_defend_xt_title_001": {
    "bp": 2,
@@ -5045,7 +6123,8 @@
    "total": 8,
    "rep": [
     25
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "headhunters_sabotage_generators_multi_M_title_001": {
    "bp": 0,
@@ -5053,7 +6132,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_sabotage_servers_E_CFP_title_001": {
    "bp": 0,
@@ -5061,7 +6140,7 @@
    "rep": [
     75
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_sabotage_servers_H_XT_Title_001": {
    "bp": 0,
@@ -5084,7 +6163,7 @@
    "rep": [
     3200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_searchbody_danger_outpost_title_001": {
    "bp": 0,
@@ -5152,7 +6231,7 @@
     200,
     400
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_001": {
    "bp": 0,
@@ -5160,7 +6239,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_002": {
    "bp": 0,
@@ -5168,7 +6247,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_003": {
    "bp": 0,
@@ -5176,7 +6255,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_004": {
    "bp": 0,
@@ -5184,7 +6263,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_005": {
    "bp": 0,
@@ -5192,7 +6271,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_title_006": {
    "bp": 0,
@@ -5200,7 +6279,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_UGF_destroy_E_title_001": {
    "bp": 0,
@@ -5248,7 +6327,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_UGF_eliminateall_title_001": {
    "bp": 0,
@@ -5264,7 +6343,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_clearcrimestat_rep_title_01": {
    "bp": 0,
@@ -5272,7 +6351,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "northrock_SOO_repeat_title_001": {
    "bp": 1,
@@ -5297,9 +6376,10 @@
    "bp": 0,
    "total": 2,
    "rep": [
+    100,
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "recovery_title": {
    "bp": 13,
@@ -5307,7 +6387,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_E": {
    "bp": 0,
@@ -5315,7 +6395,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_H": {
    "bp": 0,
@@ -5323,7 +6403,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_M": {
    "bp": 0,
@@ -5331,7 +6411,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_S": {
    "bp": 0,
@@ -5339,7 +6419,7 @@
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_VE": {
    "bp": 0,
@@ -5347,7 +6427,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_VH": {
    "bp": 0,
@@ -5355,7 +6435,7 @@
    "rep": [
     250
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_title_intro": {
    "bp": 0,
@@ -5363,7 +6443,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "shubin_rockcracker_pvp_title_01": {
    "bp": 30,
@@ -5495,7 +6575,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_H_01": {
    "bp": 0,
@@ -5503,7 +6583,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_M_01": {
    "bp": 0,
@@ -5511,7 +6591,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_S_01": {
    "bp": 0,
@@ -5519,7 +6599,7 @@
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_VE_01": {
    "bp": 0,
@@ -5527,7 +6607,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_VH_01": {
    "bp": 0,
@@ -5535,7 +6615,7 @@
    "rep": [
     250
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_intro_01": {
    "bp": 0,
@@ -5543,7 +6623,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_E_title_003": {
    "bp": 0,
@@ -5650,7 +6730,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_title_H": {
    "bp": 0,
@@ -5658,7 +6738,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_title_M": {
    "bp": 0,
@@ -5666,7 +6746,7 @@
    "rep": [
     150
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_title_S": {
    "bp": 0,
@@ -5674,7 +6754,7 @@
    "rep": [
     300
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_title_VE": {
    "bp": 0,
@@ -5682,7 +6762,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_title_VH": {
    "bp": 0,
@@ -5690,7 +6770,7 @@
    "rep": [
     250
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_searchbody_space_E_Title_001": {
    "bp": 0,
@@ -5753,27 +6833,6 @@
   },
   "Adagio_Industrial_Component_Salvage_Levski_H_Desc_001": {
    "bp": 1,
-   "total": 1,
-   "items": [
-    "Abrade Scraper Module",
-    "Cinch Scraper Module",
-    "Comer Scraper Module",
-    "Hart Scraper Module",
-    "Trawler Scraper Module"
-   ],
-   "rep": [
-    150
-   ],
-   "req": [
-    [
-     "Contractor",
-     2200
-    ]
-   ],
-   "faction": "Adagio Holdings"
-  },
-  "Adagio_Industrial_Component_Salvage_Levski_M_Desc_001": {
-   "bp": 2,
    "total": 2,
    "items": [
     "Abrade Scraper Module",
@@ -5783,15 +6842,44 @@
     "Trawler Scraper Module"
    ],
    "rep": [
-    100
+    150,
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ],
+    [
+     "Veteran Contractor",
+     4800
+    ]
+   ]
+  },
+  "Adagio_Industrial_Component_Salvage_Levski_M_Desc_001": {
+   "bp": 2,
+   "total": 3,
+   "items": [
+    "Abrade Scraper Module",
+    "Cinch Scraper Module",
+    "Comer Scraper Module",
+    "Hart Scraper Module",
+    "Trawler Scraper Module"
+   ],
+   "rep": [
+    100,
+    175
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
+    ],
+    [
+     "Sr. Contractor",
+     1650
     ]
-   ],
-   "faction": "Adagio Holdings"
+   ]
   },
   "Adagio_Industrial_Component_Salvage_Pyro_E_Desc_001": {
    "bp": 0,
@@ -5816,7 +6904,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Adagio Holdings"
@@ -5837,7 +6925,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Adagio Holdings"
@@ -5865,7 +6953,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Adagio Holdings"
@@ -5886,21 +6974,21 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Adagio Holdings"
   },
   "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 14,
    "rep": [
     100
    ]
   },
   "Adagio_Industrial_Component_Salvage_Universal_H_Desc_001": {
    "bp": 3,
-   "total": 3,
+   "total": 4,
    "items": [
     "Abrade Scraper Module",
     "Cinch Scraper Module",
@@ -5909,19 +6997,48 @@
     "Trawler Scraper Module"
    ],
    "rep": [
-    150
+    150,
+    400
    ],
    "req": [
     [
      "Contractor",
-     2200
+     750
+    ],
+    [
+     "Veteran Contractor",
+     4800
     ]
-   ],
-   "faction": "Adagio Holdings"
+   ]
   },
   "Adagio_Industrial_Component_Salvage_Universal_M_Desc_001": {
    "bp": 8,
-   "total": 8,
+   "total": 9,
+   "items": [
+    "Abrade Scraper Module",
+    "Cinch Scraper Module",
+    "Comer Scraper Module",
+    "Hart Scraper Module",
+    "Trawler Scraper Module"
+   ],
+   "rep": [
+    100,
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ]
+  },
+  "Adagio_Industrial_Salvage_Universal_E_Desc_001": {
+   "bp": 3,
+   "total": 4,
    "items": [
     "Abrade Scraper Module",
     "Cinch Scraper Module",
@@ -5935,28 +7052,14 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Adagio Holdings"
-  },
-  "Adagio_Industrial_Salvage_Universal_E_Desc_001": {
-   "bp": 3,
-   "total": 3,
-   "items": [
-    "Abrade Scraper Module",
-    "Cinch Scraper Module",
-    "Comer Scraper Module",
-    "Hart Scraper Module",
-    "Trawler Scraper Module"
-   ],
-   "rep": [
-    100
-   ]
+   "faction": "United Resource Workers"
   },
   "Adagio_Industrial_Salvage_Universal_E_Desc_002": {
    "bp": 3,
-   "total": 3,
+   "total": 4,
    "items": [
     "Abrade Scraper Module",
     "Cinch Scraper Module",
@@ -5966,7 +7069,14 @@
    ],
    "rep": [
     100
-   ]
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
   },
   "Adagio_Industrial_Salvage_Universal_Intro_Desc_001": {
    "bp": 3,
@@ -5984,7 +7094,7 @@
   },
   "Adagio_Industrial_Salvage_Universal_M_Desc_001": {
    "bp": 7,
-   "total": 7,
+   "total": 9,
    "items": [
     "Abrade Scraper Module",
     "Cinch Scraper Module",
@@ -5993,92 +7103,244 @@
     "Trawler Scraper Module"
    ],
    "rep": [
-    100
+    100,
+    175
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
+    ],
+    [
+     "Contractor",
+     750
     ]
-   ],
-   "faction": "Adagio Holdings"
+   ]
   },
-  "BHG_Certification_Easy_Desc": {
+  "Adagio_LawfulSalvage_BuyInHuge_H_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 2,
+   "rep": [
+    400
+   ]
+  },
+  "Adagio_LawfulSalvage_BuyInLarge_M_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    175
+   ]
+  },
+  "Adagio_LawfulSalvage_BuyInSmall_E_Desc_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    50,
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Cooler_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
    "rep": [
     50
+   ]
+  },
+  "Adagio_RecoverComponent_Cooler_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ],
    "req": [
     [
-     "Junior Guild Member",
-     3000
+     "Sr. Contractor",
+     1650
     ]
    ],
-   "faction": "Bounty Hunters Guild"
+   "faction": "United Resource Workers"
+  },
+  "Adagio_RecoverComponent_Cooler_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Powerplant_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Powerplant_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Adagio_RecoverComponent_Powerplant_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Quantum_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Quantum_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Adagio_RecoverComponent_Quantum_M_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Waveshift"
+   ],
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_RecoverComponent_Shield_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "Adagio_RecoverComponent_Shield_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Adagio_RecoverComponent_Shield_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Adagio_ResourceGathering_SmallList_VE_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    50
+   ]
+  },
+  "BHG_Certification_Easy_Desc": {
+   "bp": 0,
+   "total": 11,
+   "rep": [
+    50,
+    100
+   ],
+   "req": [
+    [
+     "Probationary Guild Member",
+     500
+    ],
+    [
+     "Junior Guild Member",
+     1050
+    ]
+   ]
   },
   "BHG_Certification_Hard_Desc": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    400
    ],
    "req": [
     [
      "Senior Guild Member",
-     40000
+     17200
     ]
-   ],
-   "faction": "Bounty Hunters Guild"
+   ]
   },
   "BHG_Certification_Medium_Desc": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    175
    ],
    "req": [
     [
      "Guild Member",
-     10000
+     2100
     ]
-   ],
-   "faction": "Bounty Hunters Guild"
+   ]
   },
   "BHG_Certification_Super_Desc": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    425
    ],
    "req": [
     [
      "Guild Steward",
-     480000
+     128550
     ]
-   ],
-   "faction": "Bounty Hunters Guild"
+   ]
   },
   "BHG_Certification_VeryEasy_Desc": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
     50
    ]
   },
   "BHG_Certification_VeryHard_Desc": {
    "bp": 0,
-   "total": 9,
+   "total": 11,
    "rep": [
-    50
+    50,
+    425
    ],
    "req": [
     [
      "Veteran Guild Member",
-     200000
+     53750
     ]
-   ],
-   "faction": "Bounty Hunters Guild"
+   ]
   },
   "BHG_ShipWaveAttack_DrawOutBoss_H_Desc_001": {
    "bp": 0,
@@ -6089,7 +7351,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -6103,7 +7365,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -6117,7 +7379,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -6598,7 +7860,7 @@
    "rep": [
     200
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_02_desc": {
    "bp": 1,
@@ -6609,10 +7871,7 @@
     "RN-7s",
     "S00 Hofstede"
    ],
-   "rep": [
-    200
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_03_desc": {
    "bp": 1,
@@ -6629,9 +7888,6 @@
     "Strata Helmet Levski Edition",
     "Strata Legs Levski Edition"
    ],
-   "rep": [
-    200
-   ],
    "req": [
     [
      "Associate",
@@ -6639,7 +7895,7 @@
     ]
    ],
    "faction": "Recco Battaglia",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_04_desc": {
    "bp": 1,
@@ -6666,7 +7922,7 @@
     ]
    ],
    "faction": "Recco Battaglia",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_05_desc": {
    "bp": 1,
@@ -6695,7 +7951,7 @@
     ]
    ],
    "faction": "Recco Battaglia",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_06_desc": {
    "bp": 1,
@@ -6724,7 +7980,7 @@
     ]
    ],
    "faction": "Recco Battaglia",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Battaglia_RPT_Scan_Golem_desc": {
    "bp": 0,
@@ -6839,7 +8095,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Bit Zeros"
@@ -6867,7 +8123,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Bit Zeros"
@@ -6895,7 +8151,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Bit Zeros"
@@ -6944,7 +8200,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Bit Zeros"
@@ -6972,7 +8228,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Bit Zeros"
@@ -7021,10 +8277,123 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Bit Zeros"
+  },
+  "CB_URWG_G_Cornerstone_Diagnostics_Download_Single_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Antenna_3Locations_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Extractor_Multi_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_G_Cornerstone_PowerOn-Relay_3Location_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Verdict \"Adder Camo\" LMG",
+    "Verdict \"Barricade\" LMG",
+    "Verdict \"Copse Camo\" LMG",
+    "Verdict \"Derivation\" LMG",
+    "Verdict \"Dire Camo\" LMG",
+    "Verdict \"Memoir\" LMG",
+    "Verdict \"Rancor\" LMG",
+    "Verdict \"Urban Camo\" LMG",
+    "Verdict LMG",
+    "Verdict LMG Battery (75 cap)"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Antenna_Single_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Extractor_Single_E_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Cambio SRT Canister"
+   ],
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_L_Cornerstone_PowerOn-Sprinkler_Single_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "CB_URWG_R_Cornerstone_Diagnostics_Download_Single_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Antenna_Multi_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Relay_Single_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "CB_URWG_R_Cornerstone_PowerOn-Sprinkler_Multi_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
   },
   "CFP_Delivery_Outpost_Multi_desc_001": {
    "bp": 0,
@@ -7037,15 +8406,15 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7060,55 +8429,50 @@
   "CFP_MissingPerson_RetrieveStolenGoods_XT_H_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    3200
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_MissingPerson_Theft_Outpost_HH_H_desc_001": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    800
+   "req": [
+    [
+     "Head Contractor",
+     10250
+    ]
    ],
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "CFP_MissingPerson_Theft_Outpost_XT_VH_desc_001": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    1500
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_MissingPerson_Theft_XSOutpost_XT_H_desc_001": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    800
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RecoverCargo_Easy_Description": {
    "bp": 8,
@@ -7158,7 +8522,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7188,7 +8552,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7218,7 +8582,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7248,7 +8612,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7256,32 +8620,26 @@
   "CFP_RetrieveCargo_AsteroidBase_VE_desc_001": {
    "bp": 0,
    "total": 8,
-   "rep": [
-    25
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_CrimBase_H_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    1200
-   ],
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_CrimBase_M_desc_001": {
    "bp": 0,
@@ -7292,49 +8650,40 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_CrimBase_XT_VH_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    2400
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_Lagrange_E_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    25
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_RetrieveCargo_Lagrange_M_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    150
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_SabotageRelays_HH_001_Desc": {
    "bp": 0,
@@ -7345,7 +8694,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7359,7 +8708,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7370,7 +8719,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "CFP_SecurityPatrol_E_Desc_001": {
    "bp": 0,
@@ -7381,7 +8730,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7395,7 +8744,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7409,7 +8758,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7423,7 +8772,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7444,7 +8793,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7458,7 +8807,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7472,7 +8821,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7486,7 +8835,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -7796,6 +9145,13 @@
     1166
    ]
   },
+  "Cornerstone_DownloadData_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
   "Covalex_Delivery_Nyx_Medium_Desc_001": {
    "bp": 0,
    "total": 4,
@@ -7812,7 +9168,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Covalex"
@@ -7833,7 +9189,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Covalex"
@@ -7847,10 +9203,156 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Covalex"
+  },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
+   ],
+   "req": [
+    [
+     "Member",
+     950
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_1to3_AidConstruction_Reverse_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Member",
+     950
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_L_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Devastator \"Desert Shadow\" Shotgun"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_1to3_ResourceRequired_Reverse_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_L_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "MaxLift Tractor Beam"
+   ],
+   "rep": [
+    425
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "Covalex_HaulCargo_3to1_AidConstruction_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "Covalex_HaulCargo_AToB_Intro_desc": {
    "bp": 0,
@@ -7858,6 +9360,41 @@
    "rep": [
     50,
     100
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_Desc": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ]
+  },
+  "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "Covalex_HaulCargo_AToB_Rehire_desc": {
@@ -7876,7 +9413,7 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ]
    ],
    "faction": "Covalex"
@@ -7903,15 +9440,15 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Covalex"
@@ -7933,7 +9470,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -7955,7 +9492,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -7977,7 +9514,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -7991,7 +9528,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Covalex"
@@ -8005,7 +9542,7 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ]
    ],
    "faction": "Covalex"
@@ -8043,7 +9580,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8065,7 +9602,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8082,19 +9619,19 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Covalex"
@@ -8112,23 +9649,23 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ]
    ],
    "faction": "Covalex"
@@ -8143,11 +9680,11 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Covalex"
@@ -8164,19 +9701,19 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Covalex"
@@ -8194,23 +9731,23 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8227,19 +9764,19 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Covalex"
@@ -8257,23 +9794,23 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ]
    ],
    "faction": "Covalex"
@@ -8292,27 +9829,27 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8327,11 +9864,11 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Covalex"
@@ -8347,15 +9884,15 @@
    "req": [
     [
      "Member",
-     5250
+     950
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8386,7 +9923,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8408,7 +9945,7 @@
    "req": [
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Covalex"
@@ -8422,7 +9959,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Covalex"
@@ -8436,7 +9973,7 @@
    "req": [
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Covalex"
@@ -8450,7 +9987,7 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ]
    ],
    "faction": "Covalex"
@@ -8464,7 +10001,7 @@
    "req": [
     [
      "Senior",
-     77750
+     7400
     ]
    ],
    "faction": "Covalex"
@@ -8478,7 +10015,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Covalex"
@@ -8492,7 +10029,7 @@
    "req": [
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Covalex"
@@ -8506,7 +10043,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8520,7 +10057,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8542,7 +10079,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8556,7 +10093,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8570,7 +10107,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8584,7 +10121,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Dead Saints"
@@ -8598,7 +10135,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Dead Saints"
@@ -8612,7 +10149,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Dead Saints"
@@ -8626,7 +10163,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Dead Saints"
@@ -8640,7 +10177,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Dead Saints"
@@ -8661,7 +10198,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Dead Saints"
@@ -8688,10 +10225,24 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Dead Saints"
+  },
+  "EckhartSecurity_ChainLocate_KillSingle_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
   },
   "EckhartSecurity_Defend_E_Desc_001": {
    "bp": 0,
@@ -8765,7 +10316,7 @@
   },
   "EckhartSecurity_EliminateAll_DC_Desc_001": {
    "bp": 0,
-   "total": 4,
+   "total": 1,
    "rep": [
     500
    ],
@@ -8773,10 +10324,6 @@
     [
      "Security Trainee",
      1
-    ],
-    [
-     "Jr. Security Contractor",
-     5000
     ]
    ],
    "faction": "Eckhart Security"
@@ -8797,7 +10344,7 @@
   },
   "EckhartSecurity_EliminateBoss_DC_Desc_001": {
    "bp": 2,
-   "total": 3,
+   "total": 2,
    "items": [
     "C-788 Cannon",
     "Draugar Gatling",
@@ -8811,10 +10358,6 @@
     500
    ],
    "req": [
-    [
-     "Security Trainee",
-     1
-    ],
     [
      "Jr. Security Contractor",
      5000
@@ -8839,6 +10382,171 @@
     ]
    ],
    "faction": "Eckhart Security"
+  },
+  "EckhartSecurity_KillMultiple_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_KillMultiple_M_Desc_001": {
+   "bp": 2,
+   "total": 2,
+   "items": [
+    "Demeco LMG",
+    "FieldLite Flashlight Yellow",
+    "Lux Flashlight",
+    "Sion Compensator1",
+    "Sion Compensator2",
+    "Sion Compensator3"
+   ],
+   "rep": [
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ],
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_KillSingle_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_KillSingle_Locked_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_KillSingle_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "EckhartSecurity_KillSingle_VE_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "EE08 (8x Telescopic)",
+    "EE16 (16x Telescopic)",
+    "PT1 (1x Holographic)"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_Locate_KillSingle_Locked_H_Desc_001": {
+   "bp": 2,
+   "total": 2,
+   "items": [
+    "Gamma Plus (3x Holographic)",
+    "Morozov-SH Arms Snowdrift",
+    "Morozov-SH Core Snowdrift",
+    "Morozov-SH Helmet Snowdrift",
+    "Morozov-SH Legs Snowdrift",
+    "RD-1 Jaeger (1x Red Dot)",
+    "TS-25 Basara (2.5x Telescopic)",
+    "Tracer Laser Pointer Green",
+    "Tracer Laser Pointer Orange"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_Locate_KillSingle_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_Locate_KillSingle_VE_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "ParaMed Refill"
+   ],
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_Locate_KillSingle_VH_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Emod Stabilizer1",
+    "Emod Stabilizer2",
+    "Myers (4x Telescopic)",
+    "OT4-RF (4x Telescopic)",
+    "Touchstone (8x Monitor)"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
   },
   "EckhartSecurity_Mercenary_Intro_Desc_001": {
    "bp": 0,
@@ -8869,13 +10577,78 @@
    "rep": [
     500
    ],
+   "asof": "5.0.0 PTU"
+  },
+  "EckhartSecurity_MultiElminateAll_S_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "EckhartSecurity_MultiElminateAll_S_Desc_002": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
    "req": [
     [
-     "Sr. Security Contractor",
-     120000
+     "Jr. Contractor",
+     350
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_MultiElminateAll_VE_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Demeco LMG Battery (100 cap)"
+   ],
+   "rep": [
+    50
+   ]
+  },
+  "EckhartSecurity_MultiLocate_KillMultiple_S_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Model-K2 \"Adder Camo\" Rifle",
+    "Model-K2 \"Copse Camo\" Rifle",
+    "Model-K2 \"Dark Gray\" Rifle",
+    "Model-K2 \"Dark Matter\" Rifle",
+    "Model-K2 \"Dire Camo\" Rifle",
+    "Model-K2 \"Metallic Gray\" Rifle",
+    "Model-K2 \"Red and Black\" Rifle",
+    "Model-K2 \"Urban Camo\" Rifle",
+    "Model-K2 Rifle",
+    "Model-K2 Rifle Battery (40 cap)"
+   ],
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "EckhartSecurity_MultiLocate_KillSingle_E_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
   },
   "EckhartSecurity_RecoverCargo_Easy_Description": {
    "bp": 0,
@@ -8886,7 +10659,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Eckhart Security"
@@ -8900,7 +10673,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Eckhart Security"
@@ -8914,7 +10687,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Eckhart Security"
@@ -8928,7 +10701,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Eckhart Security"
@@ -8949,7 +10722,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Eckhart Security"
@@ -8970,10 +10743,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Eckhart Security",
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_H_desc": {
    "bp": 1,
@@ -9002,10 +10776,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Eckhart Security",
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_M_desc": {
    "bp": 1,
@@ -9028,10 +10803,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Eckhart Security",
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_S_desc": {
    "bp": 1,
@@ -9060,10 +10836,11 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Eckhart Security",
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_VE_desc": {
    "bp": 1,
@@ -9077,7 +10854,8 @@
    ],
    "rep": [
     100
-   ]
+   ],
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_EscortShips_VH_desc": {
    "bp": 1,
@@ -9106,10 +10884,11 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
-   "faction": "Eckhart Security"
+   "faction": "Eckhart Security",
+   "asof": "5.0.0 PTU"
   },
   "Eckhart_ShipAmbush_E_desc": {
    "bp": 2,
@@ -9127,7 +10906,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Eckhart Security"
@@ -9158,7 +10937,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Eckhart Security"
@@ -9198,7 +10977,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Eckhart Security"
@@ -9229,7 +11008,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Eckhart Security"
@@ -9274,7 +11053,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Eckhart Security"
@@ -9293,6 +11072,132 @@
    "rep": [
     100
    ]
+  },
+  "FTL_Courier_Nyx_LocalSupplies_Rank1_Desc_001": {
+   "bp": 2,
+   "total": 2,
+   "items": [
+    "LH86 Pistol Magazine (25 cap)",
+    "Salvo Frag Pistol Magazine (8 cap)"
+   ],
+   "rep": [
+    50
+   ]
+  },
+  "FTL_Courier_Nyx_LocalSupplies_Rank1_Desc_002": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    100,
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "FTL_Courier_Nyx_MiningSupplies_Rank1_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    50
+   ]
+  },
+  "FTL_Courier_Nyx_MiningSupplies_Rank1_Desc_002": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "FTL_Courier_Nyx_MultiDeliveryReverse_Rank2_Desc_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "FTL_Courier_Nyx_MultiDelivery_Rank1_Desc_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "FTL_Courier_Nyx_MultiPickupDelivery_Rank2_Desc_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "FTL_Courier_Nyx_RoundTheWorld_Rank2_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "FTL_Courier_Stanton_Easy_Desc_001": {
    "bp": 58,
@@ -9326,7 +11231,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "FTL Courier"
@@ -9340,7 +11245,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "FTL Courier"
@@ -9354,7 +11259,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "FTL Courier"
@@ -9375,7 +11280,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "FTL Courier"
@@ -9389,7 +11294,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "FTL Courier"
@@ -9410,7 +11315,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "FTL Courier"
@@ -9425,11 +11330,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "Firesale_CFP_Description_LargeDonation": {
    "bp": 0,
@@ -9441,11 +11346,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "Firesale_CFP_Description_MediumDonation": {
    "bp": 0,
@@ -9457,11 +11362,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Description_01": {
    "bp": 0,
@@ -9473,11 +11378,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Description_LargeDonations": {
    "bp": 0,
@@ -9489,11 +11394,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Firesale_HH_Description_MediumDonations": {
    "bp": 0,
@@ -9505,11 +11410,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendDestructibleEntites_E_Desc_001": {
    "bp": 4,
@@ -9528,7 +11433,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9550,7 +11455,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9572,7 +11477,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9594,7 +11499,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9616,7 +11521,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9638,7 +11543,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9690,7 +11595,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9761,7 +11666,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9813,7 +11718,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9884,7 +11789,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -9936,7 +11841,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10007,14 +11912,14 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Foxwell Enforcement"
   },
   "Foxwell_DefendLocation_E_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10029,14 +11934,15 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_H_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10051,14 +11957,15 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_M_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10073,14 +11980,15 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_S_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10096,14 +12004,15 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_VE_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10118,14 +12027,15 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_DefendLocation_VH_Desc_001": {
-   "bp": 8,
-   "total": 8,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Antium Arms Storm",
     "Antium Core Storm",
@@ -10140,10 +12050,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_EliminateAll_Allies_desc_001": {
    "bp": 4,
@@ -10164,7 +12075,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10188,7 +12099,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10246,7 +12157,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10270,7 +12181,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10294,7 +12205,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10382,7 +12293,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10404,7 +12315,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10426,7 +12337,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10448,7 +12359,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10485,7 +12396,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10506,7 +12417,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10527,7 +12438,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10548,7 +12459,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10569,7 +12480,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10604,7 +12515,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10626,7 +12537,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10648,7 +12559,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10670,7 +12581,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10726,13 +12637,13 @@
    ]
   },
   "Foxwell_bombingrun_E_desc_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "items": [
+    "Antium Arms Maroon",
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
     "Antium Core Moss Camo",
-    "Antium Helmet Jet",
     "Antium Helmet Maroon",
     "Antium Helmet Moss Camo",
     "Antium Legs Maroon",
@@ -10744,19 +12655,20 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_H_desc_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "items": [
+    "Antium Arms Maroon",
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
     "Antium Core Moss Camo",
-    "Antium Helmet Jet",
     "Antium Helmet Maroon",
     "Antium Helmet Moss Camo",
     "Antium Legs Maroon",
@@ -10768,19 +12680,20 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_M_desc_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "items": [
+    "Antium Arms Maroon",
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
     "Antium Core Moss Camo",
-    "Antium Helmet Jet",
     "Antium Helmet Maroon",
     "Antium Helmet Moss Camo",
     "Antium Legs Maroon",
@@ -10792,10 +12705,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_bombingrun_S_desc_001": {
    "bp": 4,
@@ -10816,7 +12730,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -10839,13 +12753,13 @@
    ]
   },
   "Foxwell_bombingrun_VH_desc_001": {
-   "bp": 4,
-   "total": 4,
+   "bp": 1,
+   "total": 1,
    "items": [
+    "Antium Arms Maroon",
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
     "Antium Core Moss Camo",
-    "Antium Helmet Jet",
     "Antium Helmet Maroon",
     "Antium Helmet Moss Camo",
     "Antium Legs Maroon",
@@ -10857,10 +12771,11 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
-   "faction": "Foxwell Enforcement"
+   "faction": "Foxwell Enforcement",
+   "asof": "5.0.0 PTU"
   },
   "Foxwell_destroyprobe_M_desc_001": {
    "bp": 4,
@@ -10963,11 +12878,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11038,7 +12953,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11091,7 +13006,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11162,7 +13077,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -11215,7 +13130,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11286,7 +13201,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -11300,7 +13215,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11314,7 +13229,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11328,7 +13243,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11342,7 +13257,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -11363,7 +13278,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -11377,7 +13292,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11391,7 +13306,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11412,7 +13327,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11426,7 +13341,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -11447,7 +13362,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -11461,7 +13376,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11475,7 +13390,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11489,7 +13404,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11503,7 +13418,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11517,7 +13432,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11531,94 +13446,100 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
   },
   "Headhunters_DefendLocation_E_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     100
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_H_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     200
    ],
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_M_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     150
    ],
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_S_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     300
    ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_VE_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     100
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_DefendLocation_VH_Desc_001": {
    "bp": 0,
-   "total": 9,
+   "total": 3,
    "rep": [
     250
    ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_Delivery_Outpost_Multi_desc_001": {
    "bp": 0,
@@ -11631,15 +13552,15 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11681,11 +13602,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_CrimBase_H_desc_001": {
    "bp": 0,
@@ -11696,11 +13617,11 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_CrimBase_XT_VH_desc_001": {
    "bp": 0,
@@ -11711,11 +13632,11 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Intro_desc_001": {
    "bp": 0,
@@ -11723,7 +13644,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Lagrange_E_desc_001": {
    "bp": 0,
@@ -11731,7 +13652,7 @@
    "rep": [
     25
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_Lagrange_E_desc_002": {
    "bp": 0,
@@ -11742,11 +13663,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_RetrieveCargo_RegionLink_E_desc_001": {
    "bp": 0,
@@ -11757,11 +13678,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_SabotageRelays_CFP_001_Desc": {
    "bp": 0,
@@ -11772,7 +13693,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11786,7 +13707,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11800,11 +13721,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Headhunters_SecurityPatrol_E_Desc_001": {
    "bp": 0,
@@ -11815,7 +13736,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -11829,7 +13750,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -11843,7 +13764,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11857,7 +13778,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -11878,7 +13799,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -11902,7 +13823,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -11926,18 +13847,18 @@
   },
   "Highpoint_KillAnimal_OneType_desc": {
    "bp": 0,
-   "total": 3,
+   "total": 2,
    "rep": [
     100
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Highpoint Wilderness Specialists",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_AtLocation_desc": {
    "bp": 0,
@@ -11945,7 +13866,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_AtLocation_multi_desc": {
    "bp": 0,
@@ -11957,15 +13878,15 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Highpoint Wilderness Specialists",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_Derelictoutpostscaves_Desc_E_001": {
    "bp": 0,
@@ -11992,33 +13913,33 @@
   },
   "Highpoint_KillAnimals_MultiType_H_desc": {
    "bp": 0,
-   "total": 2,
+   "total": 1,
    "rep": [
     300
    ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Highpoint Wilderness Specialists",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_MultiType_M_desc": {
    "bp": 0,
-   "total": 2,
+   "total": 1,
    "rep": [
     150
    ],
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Highpoint Wilderness Specialists",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "Highpoint_KillAnimals_rockcracker_desc_E_001": {
    "bp": 1,
@@ -12095,7 +14016,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12109,7 +14030,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12123,7 +14044,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12137,7 +14058,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12158,7 +14079,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12172,7 +14093,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12186,7 +14107,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12200,7 +14121,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12214,7 +14135,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12235,10 +14156,238 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Hockrow Agency"
+  },
+  "Hockrow_DestroyItems_Generators_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "LifeGuard Refill"
+   ],
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_DestroyItems_Generators_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Stoic Suppressor1",
+    "Stoic Suppressor2",
+    "Stoic Suppressor3"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Generators_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_Desc_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_EliminateAll_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_Locked_EliminateAll_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_Locked_EliminateAll_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_Multiple_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DestroyItems_Servers_Multiple_Locked_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Arrowhead \"Voyager\" Sniper Rifle",
+    "Devastator \"Voyager\" Shotgun",
+    "FSK-8 \"Ghost\" Combat Knife",
+    "GP-33 MOD \"Ashfall\" Grenade Launcher",
+    "LH86 \"Voyager\" Pistol",
+    "Venture Arms \"Rust Society\"",
+    "Venture Core \"Rust Society\"",
+    "Venture Helmet \"Rust Society\"",
+    "Venture Legs \"Rust Society\"",
+    "Venture Undersuit \"Rust Society\""
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DownloadMultiple_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "FarSight (8x Telescopic)"
+   ],
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DownloadMultiple_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Delta LL (1x Reflex)"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DownloadSingle_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_DownloadSingle_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DownloadSingle_Locked_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_DownloadSingle_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
   },
   "Hockrow_FacilityDelve_P2M1_Repeat_desc": {
    "bp": 8,
@@ -12327,6 +14476,143 @@
     "Zenith Laser Sniper Rifle Battery (22 Cap)"
    ]
   },
+  "Hockrow_MissingPerson_Desc_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    100
+   ]
+  },
+  "Hockrow_RecoverItem_Multiple_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_RecoverItem_Multiple_M_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Arrowhead \"Voyager\" Sniper Rifle",
+    "Devastator \"Voyager\" Shotgun",
+    "FSK-8 \"Ghost\" Combat Knife",
+    "GP-33 MOD \"Ashfall\" Grenade Launcher",
+    "LH86 \"Voyager\" Pistol",
+    "Venture Arms \"Rust Society\"",
+    "Venture Core \"Rust Society\"",
+    "Venture Helmet \"Rust Society\"",
+    "Venture Legs \"Rust Society\"",
+    "Venture Undersuit \"Rust Society\""
+   ],
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_RecoverItem_Teachs_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "req": [
+    [
+     "Veteran Contractor",
+     4800
+    ]
+   ],
+   "faction": "Hockrow Agency"
+  },
+  "Hockrow_RecoverSingle_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_RecoverSingle_H_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_RecoverSingle_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Hockrow_UploadSingle_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Argus Helmet Red/Silver",
+    "TrueDef-Pro Arms Red/Silver"
+   ],
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_UploadSingle_H_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "TrueDef-Pro Core Red/Silver",
+    "TrueDef-Pro Legs Red/Silver"
+   ],
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Hockrow_UploadSingle_Locked_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
   "Hockrow_searchbody_space_E_Desc_001": {
    "bp": 0,
    "total": 5,
@@ -12336,7 +14622,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12350,7 +14636,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12371,7 +14657,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12385,7 +14671,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12406,7 +14692,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Hockrow Agency"
@@ -12432,7 +14718,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12509,7 +14795,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12538,7 +14824,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12552,7 +14838,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12571,7 +14857,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12589,7 +14875,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12609,7 +14895,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12623,7 +14909,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12662,7 +14948,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12685,7 +14971,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12708,7 +14994,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12731,7 +15017,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12749,7 +15035,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12794,7 +15080,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12839,7 +15125,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12865,7 +15151,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12879,7 +15165,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12893,7 +15179,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12912,7 +15198,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12926,7 +15212,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12944,7 +15230,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12958,7 +15244,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12976,7 +15262,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -12994,7 +15280,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -13016,13 +15302,7 @@
    "rep": [
     200
    ],
-   "req": [
-    [
-     "Sr. Contractor",
-     5800
-    ]
-   ],
-   "faction": "InterSec Defense Solutions"
+   "asof": "5.0.0 PTU"
   },
   "Intersec_TSG_BombRun_Solo_Desc_001": {
    "bp": 1,
@@ -13044,7 +15324,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -13084,7 +15364,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -13098,7 +15378,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
@@ -13131,10 +15411,210 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "InterSec Defense Solutions"
+  },
+  "LingFamilyHauling_Delivery_Nyx_MiningGoodsNeeded_Desc": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamilyHauling_Delivery_Nyx_RelocatePersonalEffects_Desc": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    50
+   ]
+  },
+  "LingFamilyHauling_Delivery_Nyx_SmallOreDelivery_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamilyHauling_HaulCargo_1to5_SmallBitsReverse_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "LingFamilyHauling_HaulCargo_1to5_SmallBits_Desc": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamilyHauling_RecoverVehicle_Safe_Desc": {
+   "bp": 0,
+   "total": 1,
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Ling Family Hauling"
+  },
+  "LingFamily_Delivery_Nyx_MiningGoodsNeeded_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_Delivery_Nyx_MiningGoodsNeeded_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_Delivery_Nyx_RelocatePersonalEffects_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_Delivery_Nyx_RelocatePersonalEffects_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_Delivery_Nyx_SmallOreDelivery_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_Delivery_Nyx_SmallOreDelivery_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_HaulCargo_1to5_SmallBitsReverse_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_HaulCargo_1to5_SmallBitsReverse_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_HaulCargo_1to5_SmallBits_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Junior",
+     500
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "LingFamily_HaulCargo_1to5_SmallBits_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Rookie",
+     200
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "LingFamily_HaulCargo_AToB_Intro_desc": {
    "bp": 2,
@@ -13170,7 +15650,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13193,7 +15673,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13216,7 +15696,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13239,7 +15719,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13253,7 +15733,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13267,7 +15747,7 @@
    "req": [
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13281,7 +15761,7 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13295,7 +15775,7 @@
    "req": [
     [
      "Senior",
-     77750
+     7400
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13316,7 +15796,7 @@
    "req": [
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Ling Family Hauling"
@@ -13331,11 +15811,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Description_LargeDonation": {
    "bp": 0,
@@ -13347,11 +15827,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Description_MediumDonation": {
    "bp": 0,
@@ -13363,11 +15843,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Stanton_Description": {
    "bp": 0,
@@ -13378,11 +15858,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Stanton_Description_LargeDonation": {
    "bp": 0,
@@ -13393,11 +15873,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Mining_Stanton_Description_MediumDonation": {
    "bp": 0,
@@ -13408,11 +15888,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Description_01": {
    "bp": 0,
@@ -13424,11 +15904,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Description_LargeDonation": {
    "bp": 0,
@@ -13440,11 +15920,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_CFP_Salvage_Description_MediumDonation": {
    "bp": 0,
@@ -13456,11 +15936,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters",
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Description": {
    "bp": 0,
@@ -13472,11 +15952,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Description_MediumDonation": {
    "bp": 0,
@@ -13488,11 +15968,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Description_largeDonation": {
    "bp": 0,
@@ -13504,11 +15984,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Stanton_Description": {
    "bp": 0,
@@ -13519,11 +15999,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Stanton_Description_MediumDonation": {
    "bp": 0,
@@ -13534,11 +16014,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Mining_Stanton_Description_largeDonation": {
    "bp": 0,
@@ -13549,11 +16029,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Description": {
    "bp": 0,
@@ -13565,11 +16045,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Description_LargeDonation": {
    "bp": 0,
@@ -13581,11 +16061,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "LocationRush_HH_Salvage_Description_MediumDontation": {
    "bp": 0,
@@ -13597,17 +16077,168 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "Northrock_Bounty_OLP_Boss_H_desc_001": {
    "bp": 0,
    "total": 1,
    "rep": [
     150
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Hostiles_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Gas_Hostiles_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Northrock Service Group"
+  },
+  "Northrock_DestroyItems_Gas_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Northrock Service Group"
+  },
+  "Northrock_DestroyItems_Supplies_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_EL_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    100
+   ]
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_EL_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Northrock_DestroyItems_Supplies_Hostiles_M_Desc_001": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Hellion \"Adder Camo\" Pistol",
+    "Hellion \"Copse Camo\" Pistol",
+    "Hellion \"Dire Camo\" Pistol",
+    "Hellion \"Esquire\" Pistol",
+    "Hellion \"Goodnite\" Pistol",
+    "Hellion \"Primetime\" Pistol",
+    "Hellion \"Urban Camo\" Pistol",
+    "Hellion Pistol",
+    "Hellion Pistol Plasma Round"
+   ],
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Northrock_DestroyItems_Supplies_L_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Mercenary Guild"
+  },
+  "Northrock_DestroyItems_Supplies_M_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ]
+  },
+  "Northrock_RecoverCargo_Hostiles_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
    ]
   },
   "ORS_BunkerRaid_Desc": {
@@ -13713,7 +16344,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Rayari Incorporated"
@@ -13727,7 +16358,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Rayari Incorporated"
@@ -13741,7 +16372,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Rayari Incorporated"
@@ -13755,15 +16386,16 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Rayari Incorporated"
   },
   "RAIN_collectresources_multiple_GEN_desc_01": {
-   "bp": 2,
-   "total": 12,
+   "bp": 3,
+   "total": 17,
    "items": [
+    "BoreMax",
     "P8-AR Rifle",
     "P8-AR Rifle Magazine (15 Cap)",
     "Palatino Arms",
@@ -13783,17 +16415,18 @@
     "Stirling Exploration Suit"
    ],
    "rep": [
+    50,
     100,
     200
    ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Rayari Incorporated"
@@ -13818,7 +16451,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Rayari Incorporated"
@@ -13844,21 +16477,36 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Rayari Incorporated"
   },
   "RAIN_intro_desc_01": {
    "bp": 0,
-   "total": 1,
+   "total": 2,
    "rep": [
+    50,
     100
    ]
+  },
+  "RedWind_Courier_Nyx_SmallDelivery_Desc": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "RedWind_HaulCargo_AToB_ASD_Desc": {
    "bp": 0,
@@ -13869,7 +16517,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13886,15 +16534,15 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13908,7 +16556,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13922,7 +16570,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13936,7 +16584,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13952,11 +16600,11 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -13974,23 +16622,23 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14004,7 +16652,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14021,19 +16669,19 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14049,15 +16697,15 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ],
     [
      "Junior",
-     250
+     500
     ],
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14071,7 +16719,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14085,7 +16733,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14102,19 +16750,19 @@
    "req": [
     [
      "Member",
-     5250
+     950
     ],
     [
      "Experienced",
-     27750
+     2650
     ],
     [
      "Senior",
-     77750
+     7400
     ],
     [
      "Master",
-     237750
+     16600
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14143,7 +16791,7 @@
    "req": [
     [
      "Junior",
-     250
+     500
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14157,7 +16805,7 @@
    "req": [
     [
      "Rookie",
-     50
+     200
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -14171,7 +16819,7 @@
    "req": [
     [
      "Experienced",
-     27750
+     2650
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14185,10 +16833,61 @@
    "req": [
     [
      "Member",
-     5250
+     950
     ]
    ],
    "faction": "Red Wind Linehaul"
+  },
+  "RedWind_RecoverHaul_Nyx_1x16_E_Desc_001": {
+   "bp": 1,
+   "total": 2,
+   "items": [
+    "LH86 \"Desert Shadow\" Pistol"
+   ],
+   "rep": [
+    100,
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "RedWind_RecoverHaul_Nyx_1x24_E_Desc_001": {
+   "bp": 1,
+   "total": 2,
+   "items": [
+    "Salvo Frag Pistol"
+   ],
+   "rep": [
+    100,
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
+  },
+  "RedWind_RecoverHaul_Nyx_1x32_E_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    100,
+    400
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "RedWind_RecoverItem_E_Desc_001": {
    "bp": 0,
@@ -14199,7 +16898,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14213,7 +16912,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14234,7 +16933,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Red Wind Linehaul"
@@ -14255,10 +16954,34 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Red Wind Linehaul"
+  },
+  "RedWind_Recover_Nyx_1Box_VE_Desc_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    100,
+    175
+   ]
+  },
+  "RedWind_Recover_Nyx_3Box_E_Desc_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "Interstellar Transport Guild"
   },
   "RepairOxygenKiosk_DescriptionLong": {
    "bp": 0,
@@ -14266,7 +16989,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "SalvageContractor_Difficulty_Hard": {
    "bp": 0,
@@ -14274,6 +16997,109 @@
    "rep": [
     200
    ]
+  },
+  "Shubin_Industrial_FPSMine_Nyx_IntroQuantity_Apho_Hub_Desc_001": {
+   "bp": 0,
+   "total": 5,
+   "rep": [
+    50,
+    100,
+    175
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Doliv_Hub_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    400,
+    425
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ],
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_FPSMine_Nyx_MedQuantity_Apho_Hub_Desc_001": {
+   "bp": 0,
+   "total": 3,
+   "rep": [
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_GVMine_Nyx_IntroQuantity_Glac_Hub_Desc_001": {
+   "bp": 0,
+   "total": 6,
+   "rep": [
+    50,
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Feyn_Hub_Desc_001": {
+   "bp": 0,
+   "total": 1,
+   "rep": [
+    425
+   ],
+   "req": [
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_GVMine_Nyx_MedQuantity_Glac_Hub_Desc_001": {
+   "bp": 0,
+   "total": 2,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "United Resource Workers"
   },
   "Shubin_Industrial_GroundVehicle_Nyx_VH_Interstellar_Desc_001": {
    "bp": 0,
@@ -14284,7 +17110,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14298,7 +17124,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14312,7 +17138,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14326,7 +17152,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14340,7 +17166,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14354,7 +17180,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14368,7 +17194,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14382,7 +17208,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14396,7 +17222,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14431,7 +17257,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14470,7 +17296,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14493,7 +17319,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14516,7 +17342,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14539,7 +17365,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14591,7 +17417,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14613,7 +17439,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14635,7 +17461,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14657,10 +17483,92 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
+  },
+  "Shubin_Industrial_SMine_Nyx_IntroQuantity_Alum_Hub_Desc_001": {
+   "bp": 2,
+   "total": 11,
+   "items": [
+    "Okunis",
+    "Stalwart"
+   ],
+   "rep": [
+    50,
+    100
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_AlCopTinTia_Hub_Desc_001": {
+   "bp": 0,
+   "total": 4,
+   "rep": [
+    400
+   ],
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_Alum_Hub_Desc_001": {
+   "bp": 2,
+   "total": 20,
+   "items": [
+    "OptiMax",
+    "Sabir"
+   ],
+   "rep": [
+    100,
+    175,
+    400,
+    425
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ],
+    [
+     "Sr. Contractor",
+     1650
+    ]
+   ],
+   "faction": "United Resource Workers"
+  },
+  "Shubin_Industrial_SMine_Nyx_MedQuantity_Ice_Hub_Desc_001": {
+   "bp": 0,
+   "total": 10,
+   "rep": [
+    100,
+    175,
+    400
+   ],
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ],
+    [
+     "Contractor",
+     750
+    ]
+   ],
+   "faction": "United Resource Workers"
   },
   "Shubin_Industrial_ShipMining_Nyx_E_Local_Desc_001": {
    "bp": 1,
@@ -14688,7 +17596,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14721,7 +17629,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14754,7 +17662,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14804,7 +17712,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14878,7 +17786,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14928,11 +17836,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ],
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14963,7 +17871,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -14996,7 +17904,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15029,7 +17937,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15062,7 +17970,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15112,7 +18020,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15162,7 +18070,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15208,7 +18116,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15241,7 +18149,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15274,7 +18182,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15330,7 +18238,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15363,7 +18271,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15419,7 +18327,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15493,7 +18401,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15543,7 +18451,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15599,7 +18507,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15655,7 +18563,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15669,7 +18577,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -15775,6 +18683,30 @@
     25
    ]
   },
+  "TheCollector_Recipes_Desc_IroncladAssault": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Metamaterial Test #152",
+    "Metamaterial Test #173",
+    "Metamaterial Test #188"
+   ],
+   "rep": [
+    500
+   ]
+  },
+  "TheCollector_Recipes_Desc_IroncladBase": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Metamaterial Test #146",
+    "Metamaterial Test #173",
+    "Metamaterial Test #188"
+   ],
+   "rep": [
+    500
+   ]
+  },
   "TheCollector_Recipes_Desc_IrrArm": {
    "bp": 0,
    "total": 1,
@@ -15793,7 +18725,7 @@
    "bp": 1,
    "total": 1,
    "items": [
-    "Metamaterial Test #146"
+    "Metamaterial Test #152"
    ]
   },
   "TheCollector_Recipes_Desc_MiltSkull": {
@@ -15827,6 +18759,16 @@
     10
    ]
   },
+  "TheCollector_Recipes_Desc_Pitbull": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Metamaterial Test #173"
+   ],
+   "rep": [
+    20
+   ]
+  },
   "TheCollector_Recipes_Desc_RedHunterArmor": {
    "bp": 0,
    "total": 1,
@@ -15855,6 +18797,17 @@
     25
    ]
   },
+  "TheCollector_Recipes_Desc_Starlite": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Metamaterial Test #146",
+    "Metamaterial Test #152"
+   ],
+   "rep": [
+    30
+   ]
+  },
   "TheCollector_Recipes_Desc_SuperHeavyCombat": {
    "bp": 1,
    "total": 1,
@@ -15865,6 +18818,17 @@
    ],
    "rep": [
     10
+   ]
+  },
+  "TheCollector_Recipes_Desc_Tiburon": {
+   "bp": 1,
+   "total": 1,
+   "items": [
+    "Metamaterial Test #173",
+    "Metamaterial Test #188"
+   ],
+   "rep": [
+    500
    ]
   },
   "TheCollector_Recipes_Desc_VGLflightsuit": {
@@ -15906,7 +18870,10 @@
    "bp": 1,
    "total": 1,
    "items": [
-    "Metamaterial Test #152"
+    "Metamaterial Test #146"
+   ],
+   "rep": [
+    100
    ]
   },
   "TheCollector_Ships_ARGO_Raft_Desc": {
@@ -16168,18 +19135,18 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "United Wayfarers Club"
   },
   "UWC_Refueling_high_desc_001": {
-   "bp": 10,
-   "total": 10,
+   "bp": 1,
+   "total": 1,
    "items": [
     "Bendix",
     "Ezra",
@@ -16196,7 +19163,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "United Wayfarers Club"
@@ -16227,11 +19194,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "United Wayfarers Club",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "UWC_Refueling_multiple_hard_desc_001": {
    "bp": 56,
@@ -16252,15 +19219,15 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ],
     [
      "Head Contractor",
-     38000
+     10250
     ],
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "United Wayfarers Club"
@@ -16285,18 +19252,18 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "United Wayfarers Club"
   },
   "UWC_Refuelling_BespokeCapital_Desc": {
-   "bp": 6,
-   "total": 6,
+   "bp": 2,
+   "total": 2,
    "items": [
     "Bendix",
     "Ezra",
@@ -16313,10 +19280,11 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
-   "faction": "United Wayfarers Club"
+   "faction": "United Wayfarers Club",
+   "asof": "5.0.0 PTU"
   },
   "Vaughn_EliminateSpecific_FPS_Rockcracker_Maintenance_desc_001": {
    "bp": 2,
@@ -16339,7 +19307,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -16365,7 +19333,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -16391,11 +19359,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "WSTR_TimeTrial_repeat_desc_01": {
    "bp": 0,
@@ -16435,7 +19403,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "bhg_bounty_desc_ASD_Engineering_001": {
    "bp": 12,
@@ -16485,7 +19453,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -16511,7 +19479,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -16537,7 +19505,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -16563,7 +19531,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -16594,7 +19562,7 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
@@ -16608,15 +19576,16 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
     ]
    ],
    "faction": "Bounty Hunters Guild"
   },
   "bhg_bounty_desc_gen_001": {
-   "bp": 13,
-   "total": 69,
+   "bp": 19,
+   "total": 87,
    "items": [
+    "G-2 Helmet Red",
     "Monde Arms",
     "Monde Arms Hiro",
     "Monde Core",
@@ -16625,10 +19594,22 @@
     "Monde Helmet Hiro",
     "Monde Legs",
     "Monde Legs Hiro",
+    "ORC-mkV Arms Red",
+    "ORC-mkV Core Red",
+    "ORC-mkV Legs Red",
+    "Omarof (16x Telescopic)",
     "R97 Shotgun",
-    "R97 Shotgun Magazine (18 cap)"
+    "R97 Shotgun Magazine (18 cap)",
+    "Veil Flash Hider1",
+    "Veil Flash Hider2",
+    "Veil Flash Hider3"
    ],
    "rep": [
+    50,
+    100,
+    175,
+    400,
+    425,
     500,
     1000,
     2000,
@@ -16639,10 +19620,25 @@
    "req": [
     [
      "Probationary Guild Member",
-     1
+     500
+    ],
+    [
+     "Guild Member",
+     2100
+    ],
+    [
+     "Senior Guild Member",
+     17200
+    ],
+    [
+     "Veteran Guild Member",
+     53750
+    ],
+    [
+     "Guild Steward",
+     128550
     ]
-   ],
-   "faction": "Bounty Hunters Guild"
+   ]
   },
   "bitzeros_shipheist_E_desc_001": {
    "bp": 0,
@@ -16650,7 +19646,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Bit Zeros"
@@ -16661,7 +19657,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Bit Zeros"
@@ -16672,7 +19668,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Bit Zeros"
@@ -16700,10 +19696,10 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_H_001": {
    "bp": 2,
@@ -16728,11 +19724,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Bit Zeros",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_M_001": {
    "bp": 2,
@@ -16757,10 +19753,10 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_S_001": {
    "bp": 2,
@@ -16785,10 +19781,10 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_VE_001": {
    "bp": 2,
@@ -16810,7 +19806,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_VH_001": {
    "bp": 2,
@@ -16835,10 +19831,10 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_desc_intro_001": {
    "bp": 2,
@@ -16860,7 +19856,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "blackbox_recover_title_H_001": {
    "bp": 0,
@@ -16871,11 +19867,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Hockrow Agency",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_ChainElimAll_1C_ElimSpec_GenAttack_E_desc_001": {
    "bp": 1,
@@ -16894,7 +19890,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -16916,7 +19912,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -16936,7 +19932,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -16958,7 +19954,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -16980,7 +19976,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17002,7 +19998,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17022,7 +20018,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17042,7 +20038,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17062,7 +20058,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17083,7 +20079,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17125,7 +20121,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17161,16 +20157,14 @@
     "TrueDef-Pro Core Base",
     "TrueDef-Pro Legs"
    ],
-   "rep": [
-    300
-   ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Citizens For Prosperity"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "cfp_bounty_desc_HeadHunters_001": {
    "bp": 0,
@@ -17200,7 +20194,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17220,7 +20214,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17242,7 +20236,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17264,7 +20258,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17286,7 +20280,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17323,7 +20317,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17345,7 +20339,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17377,7 +20371,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17410,7 +20404,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17437,7 +20431,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17463,7 +20457,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17477,7 +20471,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17504,7 +20498,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17568,7 +20562,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17594,7 +20588,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17620,7 +20614,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17646,7 +20640,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17672,7 +20666,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17698,7 +20692,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17720,7 +20714,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17758,11 +20752,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17790,11 +20784,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17816,7 +20810,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17845,7 +20839,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17859,7 +20853,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17873,7 +20867,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17884,7 +20878,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17895,7 +20889,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -17903,131 +20897,115 @@
   "cfp_missingperson_inv_chain_h_xenothreat_desc_01": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    400
-   ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_chain_m_desc_01": {
    "bp": 0,
    "total": 2,
-   "rep": [
-    800
-   ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_e_criminalbase_desc_01": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    100
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_e_faunacave_desc_01": {
    "bp": 0,
    "total": 8,
-   "rep": [
-    25
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_e_regionlink_desc_01": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    100
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_h_xenothreat_desc_01": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    400
-   ],
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_m_criminalbase_desc_01": {
    "bp": 0,
    "total": 3,
-   "rep": [
-    200
-   ],
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_m_headhunters_desc_01": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    100
+   "req": [
+    [
+     "Contractor",
+     750
+    ]
    ],
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_inv_m_headhunters_xs_desc_01": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    100
+   "req": [
+    [
+     "Jr. Contractor",
+     350
+    ]
    ],
-   "asof": "4.10.3"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_multiple_sabotage_servers_H_XT_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    1500
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_sabotage_servers_H_HH_desc_001": {
    "bp": 0,
@@ -18040,48 +21018,38 @@
   "cfp_missingperson_sabotage_servers_H_XT_desc_001": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    1500
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_sabotage_servers_VH_XT_desc_001": {
    "bp": 0,
    "total": 1,
-   "rep": [
-    1500
-   ],
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_missingperson_sabotage_servers_retrievecargo_VH_XT_desc_001": {
    "bp": 0,
    "total": 4,
-   "rep": [
-    1200,
-    1500
-   ],
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_sabotage_VH_desc_001": {
    "bp": 1,
@@ -18108,7 +21076,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18138,7 +21106,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18174,16 +21142,14 @@
     "TrueDef-Pro Core Base",
     "TrueDef-Pro Legs"
    ],
-   "rep": [
-    25
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Citizens For Prosperity"
+   "faction": "Citizens For Prosperity",
+   "asof": "5.0.0 PTU"
   },
   "cfp_sabotage_server_elimiatespecific_HH_desc_001": {
    "bp": 1,
@@ -18208,7 +21174,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18250,11 +21216,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18296,11 +21262,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18330,7 +21296,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity"
@@ -18338,87 +21304,71 @@
   "cfp_searchbody_danger_cave_desc_001": {
    "bp": 0,
    "total": 8,
-   "rep": [
-    100
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_searchbody_danger_outpost_desc_001": {
    "bp": 0,
    "total": 5,
-   "rep": [
-    100,
-    200,
-    400
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_searchbody_nodanger_cave_desc_001": {
    "bp": 0,
    "total": 8,
-   "rep": [
-    25,
-    100
-   ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_searchbody_nodanger_outpost_desc_001": {
    "bp": 0,
    "total": 5,
-   "rep": [
-    25,
-    100,
-    150
-   ],
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
+    ],
+    [
+     "Contractor",
+     750
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "cfp_searchbody_nodanger_station_desc_001": {
    "bp": 0,
    "total": 2,
-   "rep": [
-    100
-   ],
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Citizens For Prosperity",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "deadsaints_recoveritem_E_Desc_001": {
    "bp": 0,
@@ -18429,7 +21379,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Dead Saints"
@@ -18443,7 +21393,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Dead Saints"
@@ -18464,7 +21414,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Dead Saints"
@@ -18485,7 +21435,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Dead Saints"
@@ -18529,7 +21479,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Eckhart Security"
@@ -18555,7 +21505,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Eckhart Security"
@@ -18581,7 +21531,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Eckhart Security"
@@ -18607,7 +21557,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Eckhart Security"
@@ -18671,7 +21621,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Eckhart Security"
@@ -18697,7 +21647,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Eckhart Security"
@@ -18723,7 +21673,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Eckhart Security"
@@ -18749,7 +21699,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Eckhart Security"
@@ -18775,7 +21725,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Eckhart Security"
@@ -18801,14 +21751,14 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Eckhart Security"
   },
   "foxwell_DefendShip_E_desc_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "items": [
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
@@ -18824,8 +21774,8 @@
    ]
   },
   "foxwell_DefendShip_H_desc_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "items": [
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
@@ -18842,22 +21792,22 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Foxwell Enforcement"
   },
   "foxwell_DefendShip_M_desc_001": {
-   "bp": 13,
-   "total": 13,
+   "bp": 11,
+   "total": 11,
    "items": [
     "Antium Arms Moss Camo",
     "Antium Core Maroon",
@@ -18874,11 +21824,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Foxwell Enforcement"
@@ -18902,7 +21852,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -18926,7 +21876,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -18950,7 +21900,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -18974,7 +21924,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -18998,7 +21948,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -19022,7 +21972,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19046,7 +21996,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19070,7 +22020,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19094,7 +22044,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -19126,7 +22076,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -19140,11 +22090,11 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_EliminateAll_Missing_Xenothreat_VH_desc_001": {
    "bp": 0,
@@ -19155,11 +22105,11 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_EliminateAll_XenoThreat_H_desc_001": {
    "bp": 1,
@@ -19180,7 +22130,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19204,7 +22154,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19238,7 +22188,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19264,7 +22214,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19288,7 +22238,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19323,11 +22273,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19351,7 +22301,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19414,7 +22364,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19440,7 +22390,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19466,7 +22416,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -19490,7 +22440,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -19504,7 +22454,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19518,11 +22468,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19536,7 +22486,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19550,7 +22500,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19564,7 +22514,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19578,11 +22528,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ],
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19596,7 +22546,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19610,11 +22560,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_bombingrun_S_desc_001": {
    "bp": 0,
@@ -19625,7 +22575,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19643,7 +22593,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -19657,7 +22607,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -19668,7 +22618,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19679,7 +22629,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19690,7 +22640,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -19714,7 +22664,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19728,7 +22678,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19742,7 +22692,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19756,7 +22706,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19770,7 +22720,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19798,7 +22748,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -19812,7 +22762,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -19826,7 +22776,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -19850,7 +22800,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -19882,7 +22832,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19906,7 +22856,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19930,7 +22880,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19954,7 +22904,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -19979,7 +22929,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -20011,7 +22961,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters"
@@ -20035,7 +22985,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20110,7 +23060,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20151,7 +23101,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -20192,7 +23142,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -20233,7 +23183,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -20274,7 +23224,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -20315,7 +23265,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20356,7 +23306,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -20397,7 +23347,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20472,7 +23422,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -20486,7 +23436,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -20500,7 +23450,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -20515,7 +23465,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20526,7 +23476,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters"
@@ -20537,7 +23487,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters"
@@ -20551,11 +23501,11 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_missingperson_sabotage_server_H_XT_desc_001": {
    "bp": 0,
@@ -20567,11 +23517,11 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_multikillship_base_Generic_M_desc_001": {
    "bp": 4,
@@ -20609,7 +23559,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -20623,7 +23573,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20637,21 +23587,26 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "headhunters_sabotage_generators_multi_M_desc_001": {
    "bp": 0,
    "total": 4,
+   "rep": [
+    200
+   ],
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "faction": "Headhunters"
+   "faction": "Headhunters",
+   "asof": "5.0.0 PTU"
   },
   "headhunters_sabotage_servers_E_CFP_desc_001": {
    "bp": 0,
@@ -20659,7 +23614,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20674,11 +23629,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ],
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Headhunters"
@@ -20692,7 +23647,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters"
@@ -20703,7 +23658,7 @@
    "req": [
     [
      "Elite Contractor",
-     95250
+     21150
     ]
    ],
    "faction": "Headhunters"
@@ -20717,11 +23672,11 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_searchbody_danger_station_desc_001": {
    "bp": 0,
@@ -20732,11 +23687,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_searchbody_nodanger_outpost_desc_001": {
    "bp": 0,
@@ -20744,7 +23699,7 @@
    "rep": [
     50
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "headhunters_searchbody_nodanger_station_desc_001": {
    "bp": 0,
@@ -20753,7 +23708,7 @@
     25,
     50
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "hh_missingperson_inv_chain_h_xenothreat_desc_01": {
    "bp": 0,
@@ -20764,11 +23719,11 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "hh_missingperson_inv_e_criminalbase_desc_01": {
    "bp": 0,
@@ -20779,11 +23734,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "hh_missingperson_inv_e_faunacave_desc_01": {
    "bp": 0,
@@ -20796,11 +23751,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Headhunters",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "hh_missingperson_inv_m_criminalbase_desc_01": {
    "bp": 0,
@@ -20811,10 +23766,10 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "iasi_Delivery_2H_Desc": {
    "bp": 0,
@@ -21032,7 +23987,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_desc_002": {
    "bp": 0,
@@ -21040,7 +23995,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_desc_003": {
    "bp": 0,
@@ -21048,7 +24003,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_desc_004": {
    "bp": 0,
@@ -21056,7 +24011,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_desc_005": {
    "bp": 0,
@@ -21064,7 +24019,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_miles_capturegang_desc_006": {
    "bp": 0,
@@ -21072,7 +24027,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_pacheco_prisonerbreak_desc_002": {
    "bp": 0,
@@ -21080,7 +24035,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_UGF_destroy_E_desc_001": {
    "bp": 0,
@@ -21136,7 +24091,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_clearcrimestat_norep_desc_01": {
    "bp": 0,
@@ -21144,7 +24099,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "mg_ruto_clearcrimestat_rep_desc_01": {
    "bp": 0,
@@ -21152,7 +24107,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "northrock_SOO_repeat_desc_001": {
    "bp": 1,
@@ -21224,7 +24179,7 @@
    "rep": [
     500
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "recovery_desc": {
    "bp": 13,
@@ -21265,10 +24220,10 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_E": {
    "bp": 0,
@@ -21279,10 +24234,10 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_H": {
    "bp": 0,
@@ -21293,10 +24248,10 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_M": {
    "bp": 0,
@@ -21307,10 +24262,10 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_S": {
    "bp": 0,
@@ -21321,10 +24276,10 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_VE": {
    "bp": 0,
@@ -21332,7 +24287,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_VH": {
    "bp": 0,
@@ -21343,10 +24298,10 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "searchbodyspace_desc_intro": {
    "bp": 0,
@@ -21354,7 +24309,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "shubin_rockcracker_pvp_desc_01": {
    "bp": 59,
@@ -21375,7 +24330,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -21399,7 +24354,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Shubin Interstellar"
@@ -21413,10 +24368,10 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_H_01": {
    "bp": 0,
@@ -21427,10 +24382,10 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_M_01": {
    "bp": 0,
@@ -21441,10 +24396,10 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_S_01": {
    "bp": 0,
@@ -21455,11 +24410,11 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "FTL Courier",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_VE_01": {
    "bp": 0,
@@ -21467,7 +24422,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_VH_01": {
    "bp": 0,
@@ -21478,10 +24433,10 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_desc_intro_01": {
    "bp": 0,
@@ -21489,7 +24444,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "spacecollect_cargo_title_E_01": {
    "bp": 0,
@@ -21500,11 +24455,11 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Dead Saints",
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_E_desc_001": {
    "bp": 0,
@@ -21515,7 +24470,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -21541,7 +24496,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Vaughn"
@@ -21566,7 +24521,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -21592,7 +24547,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Vaughn"
@@ -21603,7 +24558,7 @@
    "rep": [
     100
    ],
-   "asof": "4.10.3"
+   "asof": "5.0.0 PTU"
   },
   "vaughn_assassination_H_desc_001": {
    "bp": 0,
@@ -21614,7 +24569,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Vaughn"
@@ -21628,7 +24583,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Vaughn"
@@ -21642,7 +24597,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -21656,7 +24611,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Vaughn"
@@ -21670,7 +24625,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Vaughn"
@@ -21684,7 +24639,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Vaughn"
@@ -21699,7 +24654,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Vaughn"
@@ -21713,7 +24668,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Vaughn"
@@ -21741,7 +24696,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Vaughn"
@@ -21838,7 +24793,7 @@
    "req": [
     [
      "Jr. Contractor",
-     800
+     350
     ]
    ],
    "faction": "Vaughn"
@@ -21852,7 +24807,7 @@
    "req": [
     [
      "Sr. Contractor",
-     5800
+     1650
     ]
    ],
    "faction": "Vaughn"
@@ -21866,7 +24821,7 @@
    "req": [
     [
      "Contractor",
-     2200
+     750
     ]
    ],
    "faction": "Vaughn"
@@ -21880,7 +24835,7 @@
    "req": [
     [
      "Head Contractor",
-     38000
+     10250
     ]
    ],
    "faction": "Vaughn"
@@ -21901,7 +24856,7 @@
    "req": [
     [
      "Veteran Contractor",
-     15000
+     4800
     ]
    ],
    "faction": "Vaughn"
