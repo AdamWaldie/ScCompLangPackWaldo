@@ -54,6 +54,11 @@ class InstallPackTest(unittest.TestCase):
         self.assertEqual(install_pack.run(self.args(), False), 0)
         self.assertEqual((self.sc / "LIVE" / "user.cfg").read_text(), "g_language = english\n")
 
+    def test_prompt_survives_closed_stdin(self):
+        with mock.patch("builtins.input", side_effect=EOFError):
+            self.assertEqual(install_pack.ask("? ", "dflt"), "dflt")
+            self.assertEqual(install_pack.ask_variant("remix"), "remix")
+
     def test_accepts_live_folder_path(self):
         self.assertEqual(install_pack.run(self.args(sc_path=self.sc / "LIVE"), False), 0)
 
