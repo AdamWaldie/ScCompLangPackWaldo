@@ -40,6 +40,14 @@ BACKUP_SUFFIX = ".waldo-backup"
 MARKER = "ScCompLangPackWaldo"  # Frontend_PU_Version ends with this in a built pack
 
 
+def ask(prompt: str, default: str = "") -> str:
+    """input() that gives the default when there is no console to read from (closed or piped stdin)."""
+    try:
+        return input(prompt).strip()
+    except (EOFError, OSError):
+        return default
+
+
 def config_path() -> Path:
     base = os.environ.get("APPDATA") or os.environ.get("XDG_CONFIG_HOME") or str(Path.home() / ".config")
     return Path(base) / "ScCompLangPackWaldo" / "settings.json"
@@ -93,8 +101,8 @@ def find_install(cli: Path | None, saved: str | None, interactive: bool) -> Path
     if not interactive:
         sys.exit("ERROR: Star Citizen install not found. Re-run with --sc-path \"<folder that contains LIVE>\".")
     while True:
-        answer = input("Couldn't find Star Citizen. Paste the folder that contains LIVE "
-                       "(e.g. D:\\Games\\StarCitizen), or press Enter to quit: ").strip().strip('"')
+        answer = ask("Couldn't find Star Citizen. Paste the folder that contains LIVE "
+                     "(e.g. D:\\Games\\StarCitizen), or press Enter to quit: ").strip('"')
         if not answer:
             sys.exit("Cancelled.")
         p = normalise_base(Path(answer))
@@ -133,7 +141,7 @@ def ask_variant(default: str) -> str:
     print("\nWhich component name format?\n"
           "  1) Remix   - M2A XL-1        (default)\n"
           "  2) Classic - XL-1 Military A")
-    answer = input(f"Press Enter for {default.title()}, or type 1 / 2: ").strip()
+    answer = ask(f"Press Enter for {default.title()}, or type 1 / 2: ")
     return {"1": "remix", "2": "classic"}.get(answer, default)
 
 
@@ -249,7 +257,7 @@ def main() -> int:
             print(e.code if isinstance(e.code, str) else f"Exited with code {e.code}")
             code = 1
     if interactive and getattr(sys, "frozen", False):
-        input("\nPress Enter to close.")  # keep the double-click console window readable
+        ask("\nPress Enter to close.")  # keep the double-click console window readable
     return code
 
 
