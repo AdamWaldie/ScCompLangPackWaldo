@@ -23,7 +23,9 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+# When frozen into the player installer (PyInstaller), bundled data/ and user.cfg sit in the unpack folder.
+REPO_ROOT = (Path(sys._MEIPASS) if getattr(sys, "frozen", False)
+             else Path(__file__).resolve().parent.parent)
 DATA_DIR = REPO_ROOT / "data"
 
 VARIANTS = ("remix", "classic")

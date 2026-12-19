@@ -1,0 +1,52 @@
+name: Build installer
+
+# Builds the single-file Windows installer players run to create the pack from their own game install,
+# and attaches it to a fixed "installer" release. The exe bundles data/ (overrides, game data), so it is
+# rebuilt whenever those or the build scripts change on main.
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", "user.cfg", "requirements.txt", ".github/workflows/installer.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: installer
+  cancel-in-progress: true
+
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Build exe
+        shell: bash
+        run: |
+          pip install --quiet zstandard pyinstaller
+          pyinstaller --onefile --console --name ScCompLangPackWaldo \
+            --paths scripts \
+            --add-data "data;data" --add-data "user.cfg;." \
+            scripts/install_pack.py
+
+      - name: Smoke test
+        shell: bash
+        run: ./dist/ScCompLangPackWaldo.exe --help | head -5
+
+      - name: Publish to the installer release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view installer >/dev/null 2>&1 || gh release create installer \
+            --title "Installer (Windows)" --latest=false \
+            --notes "Download ScCompLangPackWaldo.exe and double-click it. It builds the pack from your own Star Citizen install and installs it. Run it again after each patch."
+          gh release upload installer dist/ScCompLangPackWaldo.exe --clobber
