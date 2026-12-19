@@ -61,6 +61,20 @@ As soon as the current patch's data is published, a new release ("blueprint upda
 
 ## Install
 
+### Easiest: the installer (Windows)
+
+1. Download [`ScCompLangPackWaldo.exe`](https://github.com/AdamWaldie/ScCompLangPackWaldo/releases/download/installer/ScCompLangPackWaldo.exe)
+   and double-click it.
+2. It finds your Star Citizen folder, builds the pack from your own install (so it always matches your exact patch),
+   backs up any existing `global.ini`, and installs it. The only question is Remix or Classic, with Remix as the default.
+3. Launch the game. Run the installer again after each patch.
+
+Windows may show a SmartScreen warning for an unsigned download; choose **More info > Run anyway**.
+`--yes` asks nothing, `--variant classic` picks Classic, `--sc-path "D:\Games\StarCitizen"` points at a custom folder
+and `--uninstall` puts your original `global.ini` back. On Linux, run `python scripts/install_pack.py` (needs `pip install zstandard`).
+
+### Manual install
+
 1. Download the zip for your format from the [Releases page](https://github.com/AdamWaldie/ScCompLangPackWaldo/releases):
    - `ScCompLangPackWaldo-<version>-LIVE.zip`: Remix format
    - `ScCompLangPackWaldo-Classic-<version>-LIVE.zip`: Classic format
