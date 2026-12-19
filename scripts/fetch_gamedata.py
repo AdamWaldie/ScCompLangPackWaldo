@@ -28,7 +28,8 @@ Writes data/gamedata/LIVE.json:
                                        "req": [["Sr. Contractor", 5800]], "faction": "Dead Saints",
                                        "scenario": [255], "asof": "4.10.1"}}
       "ui_keys":      ["item_TypeUtilityTurret", ...],
-      "ui_desc_keys": {"<description key>": "<the name key it belongs to>"}
+      "ui_desc_keys": {"<description key>": "<the name key it belongs to>"},
+      "reward_pools": {"BP_MISSIONREWARD_...": ["<blueprint>", ...]}
     }
 "version"/"build"/"channel" are the best build's. "bp" counts contracts using that key that award
 blueprints, "total" all contracts using it, so the build can tell "always awards" from "only some
@@ -74,7 +75,7 @@ SCMDB_DATA = "https://scmdb.net/data"
 FLEETYARDS_API = "https://api.fleetyards.net/v1"
 USER_AGENT = "ScCompLangPackWaldo (+https://github.com/AdamWaldie/ScCompLangPackWaldo)"
 # Bump when the summary gains or changes fields, so the next run rebuilds it from the same data.
-FORMAT = 7
+FORMAT = 8
 # Which source wins between builds of the same patch, channel and build number.
 PRIORITY = {"scmdb": 2, "scunpacked": 1, "fleetyards": 0}
 
@@ -133,6 +134,8 @@ class Summary:
         self.awarding = 0
         self.ui_keys: set[str] = set()
         self.ui_desc_keys: dict[str, str] = {}
+        # Reward pools the game names with a global.ini key (BP_MISSIONREWARD_*) -> the blueprints in them.
+        self.reward_pools: dict[str, list[str]] = {}
 
     def add(self, title_key: str, desc_key: str, items: list[str], rep: int,
             req: tuple[str, int | None, str] | None, scenario: int, count: int = 1) -> None:
@@ -315,6 +318,12 @@ def summarise_scmdb(data: dict) -> Summary:
     scopes = data.get("scopes") or {}
     events = set(data.get("eventScopes") or {})
     factions = data.get("factions") or {}
+    for pool in pools.values():
+        key = (pool.get("name") or "").strip()
+        names = sorted({readable(b.get("name")) for b in pool.get("blueprints") or []} - {""})
+        # Only pools with several items need a label that says what is in them.
+        if key.upper().startswith("BP_MISSIONREWARD_") and len(names) > 1:
+            summary.reward_pools[key] = names
     for c in (data.get("contracts") or []) + (data.get("legacyContracts") or []):
         items = sorted({(b.get("name") or "").strip()
                         for r in (c.get("blueprintRewards") or [])
@@ -492,6 +501,7 @@ def main() -> int:
     descs: dict[str, dict] = {}
     ui_keys: set[str] = set()
     ui_desc_keys: dict[str, str] = {}
+    reward_pools: dict[str, list[str]] = {}
     used: list[str] = []
     best = None
     for src in sorted(sources, key=_rank, reverse=True):
@@ -509,6 +519,9 @@ def main() -> int:
         asof = "" if same else label(src)
         if not ui_keys:
             ui_keys, ui_desc_keys = summary.ui_keys, summary.ui_desc_keys
+        for k, names in summary.reward_pools.items():
+            if k.lower() not in {x.lower() for x in reward_pools}:
+                reward_pools[k] = names
         t, d = summary.result()
         for table, new in ((titles, t), (descs, d)):
             # The build matches keys case-insensitively, and the sources don't always agree on case.
@@ -526,6 +539,9 @@ def main() -> int:
         ui_keys = set(current.get("ui_keys") or [])
         ui_desc_keys = current.get("ui_desc_keys") or {}
 
+    if not reward_pools:
+        reward_pools = current.get("reward_pools") or {}
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "version": best["version"],
@@ -537,6 +553,7 @@ def main() -> int:
         "descriptions": dict(sorted(descs.items())),
         "ui_keys": sorted(ui_keys, key=str.lower),
         "ui_desc_keys": dict(sorted(ui_desc_keys.items(), key=lambda kv: kv[0].lower())),
+        "reward_pools": dict(sorted(reward_pools.items(), key=lambda kv: kv[0].lower())),
     }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({"version": best["version"], "build": best["build"], "channel": best["channel"],
                       "sources": used, "descriptions": len(descs), "titles": len(titles)}))

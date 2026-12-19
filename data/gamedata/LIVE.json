@@ -2,7 +2,7 @@
  "version": "5.0.0",
  "build": "13468618",
  "channel": "LIVE",
- "format": 7,
+ "format": 8,
  "sources": {
   "scmdb/LIVE": {
    "version": "5.0.0",
@@ -27248,5 +27248,669 @@
   "vehicle_DescXNAA_SantokYai": "vehicle_NameXNAA_SantokYai",
   "WSTR_TimeTrial_OpenTrack_Desc": "WSTR_TimeTrial_OpenTrack_Title",
   "WSTR_TimeTrial_repeat_desc_01": "WSTR_TimeTrial_repeat_title_01"
+ },
+ "reward_pools": {
+  "BP_MISSIONREWARD_ASD2A": [
+   "Corbel Arms Mire",
+   "Corbel Core Mire",
+   "Corbel Helmet Mire",
+   "Corbel Legs Mire",
+   "Fresnel Energy LMG",
+   "Fresnel Energy LMG Battery (165 Cap)",
+   "Geist Armor Arms Forest",
+   "Geist Armor Core Forest",
+   "Geist Armor Helmet Forest",
+   "Geist Armor Legs Forest",
+   "Novikov Backpack Mire",
+   "Zenith Laser Sniper Rifle"
+  ],
+  "BP_MISSIONREWARD_ASD2B": [
+   "Corbel Arms Patina",
+   "Corbel Core Patina",
+   "Corbel Helmet Patina",
+   "Corbel Legs Patina",
+   "Fresnel \"Rockfall\" Energy LMG",
+   "Fresnel Energy LMG Battery (165 Cap)",
+   "Geist Armor Arms",
+   "Geist Armor Core",
+   "Geist Armor Helmet",
+   "Geist Armor Legs",
+   "Novikov Backpack Patina",
+   "Zenith \"Landslide\" Laser Sniper Rifle"
+  ],
+  "BP_MISSIONREWARD_ASD2C": [
+   "Corbel Arms Halcyon",
+   "Corbel Core Halcyon",
+   "Corbel Helmet Halcyon",
+   "Corbel Legs Halcyon",
+   "Geist Armor Arms Desert",
+   "Geist Armor Arms Whiteout",
+   "Geist Armor Core Desert",
+   "Geist Armor Core Whiteout",
+   "Geist Armor Helmet Desert",
+   "Geist Armor Helmet Whiteout",
+   "Geist Armor Legs Desert",
+   "Geist Armor Legs Whiteout",
+   "Novikov Backpack Halcyon",
+   "Zenith \"Thunderstrike\" Laser Sniper Rifle",
+   "Zenith Laser Sniper Rifle Battery (22 Cap)"
+  ],
+  "BP_MISSIONREWARD_ASD2D": [
+   "Corbel Arms Smolder",
+   "Corbel Core Smolder",
+   "Corbel Helmet Smolder",
+   "Corbel Legs Smolder",
+   "Fresnel \"Icebox\" Energy LMG",
+   "Fresnel Energy LMG Battery (165 Cap)",
+   "Geist Armor Arms Rogue",
+   "Geist Armor Arms Whiteout",
+   "Geist Armor Core Rogue",
+   "Geist Armor Core Whiteout",
+   "Geist Armor Helmet Rogue",
+   "Geist Armor Helmet Whiteout",
+   "Geist Armor Legs Rogue",
+   "Geist Armor Legs Whiteout",
+   "Novikov Backpack Smolder"
+  ],
+  "BP_MISSIONREWARD_ASD3": [
+   "Fresnel \"Molten\" Energy LMG",
+   "Geist Armor Arms ASD Edition",
+   "Geist Armor Core ASD Edition",
+   "Geist Armor Helmet ASD Edition",
+   "Geist Armor Legs ASD Edition",
+   "Zenith \"Darkwave\" Laser Sniper Rifle",
+   "Zenith Laser Sniper Rifle Battery (22 Cap)"
+  ],
+  "BP_MISSIONREWARD_Battaglia": [
+   "Abrade Scraper Module",
+   "Arbor MH1 Mining Laser",
+   "Cinch Scraper Module",
+   "Comer Scraper Module",
+   "Harkin",
+   "Hart Scraper Module",
+   "Helix I Mining Laser",
+   "Hofstede-S1 Mining Laser",
+   "Impact I Mining Laser",
+   "Klein-S1 Mining Laser",
+   "Lawson Mining Laser",
+   "Lindstrom",
+   "Marlin",
+   "Norfield",
+   "Pitman Mining Laser",
+   "RN-7s",
+   "S0 Helix",
+   "S00 Hofstede"
+  ],
+  "BP_MISSIONREWARD_Battaglia_RPT0": [
+   "Lawson Mining Laser",
+   "Marlin",
+   "RN-7s",
+   "S00 Hofstede"
+  ],
+  "BP_MISSIONREWARD_Battaglia_RPT1": [
+   "Harkin",
+   "Lindstrom",
+   "Norfield",
+   "Pitman Mining Laser",
+   "S0 Helix",
+   "Strata Arms Levski Edition",
+   "Strata Backpack Levski Edition",
+   "Strata Core Levski Edition",
+   "Strata Helmet Levski Edition",
+   "Strata Legs Levski Edition"
+  ],
+  "BP_MISSIONREWARD_Battaglia_RPT2": [
+   "Abrade Scraper Module",
+   "Arbor MH1 Mining Laser",
+   "CF-117 Bulldog \"Hazard-Zone\" Repeater",
+   "CF-227 Badger \"Hazard-Zone\" Repeater",
+   "CF-337 Panther \"Hazard-Zone\" Repeater",
+   "Cinch Scraper Module",
+   "Comer Scraper Module",
+   "Hart Scraper Module",
+   "Helix I Mining Laser",
+   "Hofstede-S1 Mining Laser",
+   "Impact I Mining Laser",
+   "Klein-S1 Mining Laser"
+  ],
+  "BP_MISSIONREWARD_BattagliaExclusive": [
+   "CF-117 Bulldog \"Hazard-Zone\" Repeater",
+   "CF-227 Badger \"Hazard-Zone\" Repeater",
+   "CF-337 Panther \"Hazard-Zone\" Repeater",
+   "Strata Arms Levski Edition",
+   "Strata Backpack Levski Edition",
+   "Strata Core Levski Edition",
+   "Strata Helmet Levski Edition",
+   "Strata Legs Levski Edition"
+  ],
+  "BP_MISSIONREWARD_BHG_ASDFacilityDelving_EngineeringWing_EliminateSpecific": [
+   "Palatino Arms Sunstone",
+   "Palatino Core Sunstone",
+   "Palatino Helmet Sunstone",
+   "Palatino Legs Sunstone"
+  ],
+  "BP_MISSIONREWARD_BHG_ASDFacilityDelving_ResearchWing_EliminateSpecific": [
+   "Palatino Arms Daystar",
+   "Palatino Arms Metropolis",
+   "Palatino Core Daystar",
+   "Palatino Core Metropolis",
+   "Palatino Helmet Daystar",
+   "Palatino Helmet Metropolis",
+   "Palatino Legs Daystar",
+   "Palatino Legs Metropolis"
+  ],
+  "BP_MISSIONREWARD_BitZeros_BlackBoxRecovery": [
+   "Arrowhead Sniper Rifle",
+   "Arrowhead Sniper Rifle Battery (16 cap)",
+   "Aves Arms",
+   "Aves Core",
+   "Aves Helmet",
+   "Aves Legs",
+   "Aves Shrike Arms",
+   "Aves Shrike Core",
+   "Aves Shrike Helmet",
+   "Aves Shrike Legs",
+   "Lumin V SMG",
+   "Lumin V SMG Battery (45 cap)"
+  ],
+  "BP_MISSIONREWARD_BitZeros_RecoverItem_PyroNyx": [
+   "Arden-SL Arms",
+   "Arden-SL Core",
+   "Arden-SL Helmet",
+   "Arden-SL Legs",
+   "Custodian \"Midnight\" SMG",
+   "Custodian \"Scorched\" SMG",
+   "Custodian SMG",
+   "Custodian SMG Magazine (60 cap)"
+  ],
+  "BP_MISSIONREWARD_BitZeros_RecoverItem_Stanton": [
+   "Inquisitor Arms Black",
+   "Inquisitor Arms Grey",
+   "Inquisitor Core Black",
+   "Inquisitor Core Grey",
+   "Inquisitor Legs Black",
+   "Inquisitor Legs Grey",
+   "Lumin V SMG",
+   "Lumin V SMG Battery (45 cap)",
+   "Morningstar Helmet Icefall"
+  ],
+  "BP_MISSIONREWARD_BountyHuntersGuild_PAF_EliminateSpecific": [
+   "P8-AR Rifle",
+   "P8-AR Rifle Magazine (15 Cap)",
+   "Palatino Arms",
+   "Palatino Arms Moonfall",
+   "Palatino Core",
+   "Palatino Core Moonfall",
+   "Palatino Helmet",
+   "Palatino Helmet Moonfall",
+   "Palatino Legs",
+   "Palatino Legs Moonfall"
+  ],
+  "BP_MISSIONREWARD_CFP_ChainElim_1and2": [
+   "Artimex Arms Lodestone",
+   "Artimex Core Lodestone",
+   "Artimex Helmet Lodestone",
+   "Artimex Legs Lodestone",
+   "Karna \"Brimstone\" Rifle",
+   "Karna Rifle Battery (35 cap)"
+  ],
+  "BP_MISSIONREWARD_CFP_ChainElim_3": [
+   "Artimex Arms (Modified)",
+   "Artimex Core (Modified)",
+   "Karna \"Fate\" Rifle",
+   "Karna Rifle Battery (35 cap)"
+  ],
+  "BP_MISSIONREWARD_CFP_Outpost_RegionAB": [
+   "Artimex Arms",
+   "Artimex Core",
+   "Artimex Helmet",
+   "Artimex Legs",
+   "Karna Rifle",
+   "Karna Rifle Battery (35 cap)"
+  ],
+  "BP_MISSIONREWARD_CFP_Outpost_RegionC": [
+   "Artimex Arms Canuto",
+   "Artimex Core Canuto",
+   "Artimex Helmet Canuto",
+   "Artimex Legs Canuto",
+   "Karna \"Valor\" Rifle",
+   "Karna Rifle Battery (35 cap)"
+  ],
+  "BP_MISSIONREWARD_CFP_Outpost_RegionD": [
+   "Artimex Arms Wildwood",
+   "Artimex Core Wildwood",
+   "Artimex Helmet Wildwood",
+   "Artimex Legs Wildwood",
+   "Karna \"Rager\" Rifle",
+   "Karna Rifle Battery (35 cap)"
+  ],
+  "BP_MISSIONREWARD_CitizensForProsperityDestroyItems_AB": [
+   "ADP Arms Woodland",
+   "ADP Core",
+   "ADP Legs Woodland",
+   "ADP-mk4 Arms Woodland",
+   "ADP-mk4 Core Woodland",
+   "ADP-mk4 Helmet Woodland",
+   "ADP-mk4 Legs Woodland",
+   "BR-2 Shotgun",
+   "BR-2 Shotgun Magazine (12 cap)",
+   "Balor HCH Helmet",
+   "FS-9 LMG",
+   "FS-9 Magazine (75 cap)",
+   "Gallant Rifle",
+   "Gallant Rifle Battery (45 cap)"
+  ],
+  "BP_MISSIONREWARD_CitizensForProsperityDestroyItems_CD": [
+   "A03 Sniper Rifle",
+   "A03 Sniper Rifle Magazine (15 cap)",
+   "Argus Helmet",
+   "CBH-3 Helmet Base",
+   "P6-LR Magazine (8 cap)",
+   "P6-LR Sniper Rifle",
+   "PAB-1 Arms",
+   "PAB-1 Core",
+   "PAB-1 Legs",
+   "TrueDef-Pro Arms",
+   "TrueDef-Pro Core Base",
+   "TrueDef-Pro Legs"
+  ],
+  "BP_MISSIONREWARD_CitizensForProsperityRecoverCargo_Pyro": [
+   "C54 SMG",
+   "C54 SMG Magazine (50 cap)",
+   "G-2 Helmet Woodland",
+   "ORC-mkV Arms",
+   "ORC-mkV Core",
+   "ORC-mkV Legs",
+   "ORC-mkX Arms Woodland",
+   "ORC-mkX Core Woodland",
+   "ORC-mkX Helmet Woodland",
+   "ORC-mkX Legs Woodland",
+   "P8-SC SMG",
+   "P8-SC SMG Magazine (45 cap)",
+   "S71 Rifle",
+   "S71 Rifle Magazine (30 cap)"
+  ],
+  "BP_MISSIONREWARD_CombatSuit": [
+   "Bellator Jacket",
+   "Bellator Shirt and Waistcoat",
+   "Bellator Trousers",
+   "Spettro Shoes"
+  ],
+  "BP_MISSIONREWARD_Foxwell_DefendEntitiesAndEscort": [
+   "Antium Arms",
+   "Antium Core",
+   "Antium Helmet",
+   "Antium Legs",
+   "Parallax Energy Assault Rifle",
+   "Parallax Rifle Battery (80 Cap)"
+  ],
+  "BP_MISSIONREWARD_FoxwellEnforcement_Ambush": [
+   "Antium Arms Jet",
+   "Antium Core Jet",
+   "Antium Legs Jet",
+   "Parallax \"Sunstone\" Energy Assault Rifle",
+   "Parallax Rifle Battery (80 Cap)"
+  ],
+  "BP_MISSIONREWARD_FoxwellEnforcement_EscortShips": [
+   "Antium Arms Storm",
+   "Antium Core Storm",
+   "Antium Helmet Storm",
+   "Antium Legs Storm",
+   "Parallax \"Shock Trooper\" Energy Assault Rifle",
+   "Parallax Rifle Battery (80 Cap)"
+  ],
+  "BP_MISSIONREWARD_FoxwellEnforcement_Generator": [
+   "Antium Arms Moss Camo",
+   "Antium Core Maroon",
+   "Antium Core Moss Camo",
+   "Antium Helmet Jet",
+   "Antium Helmet Maroon",
+   "Antium Helmet Moss Camo",
+   "Antium Legs Maroon",
+   "Antium Legs Moss Camo"
+  ],
+  "BP_MISSIONREWARD_FoxwellEnforcement_Patrol": [
+   "Antium Arms Sand",
+   "Antium Core Sand",
+   "Antium Helmet Sand",
+   "Antium Legs Sand",
+   "Parallax \"Sanguine\" Energy Assault Rifle",
+   "Parallax Rifle Battery (80 Cap)"
+  ],
+  "BP_MISSIONREWARD_HeadHunters_MercenaryFPS_EliminateALL_RegionAB": [
+   "Atzkav \"Igniter\" Sniper Rifle",
+   "Atzkav \"Mirage\" Sniper Rifle",
+   "Atzkav Sniper Rifle",
+   "Atzkav Sniper Rifle Battery (8 cap)",
+   "Calico Arms Tactical",
+   "Calico Core Tactical",
+   "Calico Helmet Tactical",
+   "Calico Legs Tactical"
+  ],
+  "BP_MISSIONREWARD_HeadHunters_MercenaryFPS_EliminateALL_RegionCD": [
+   "DustUp Arms Tactical",
+   "DustUp Core Tactical",
+   "DustUp Helmet Tactical",
+   "DustUp Legs Tactical",
+   "Yubarev \"Igniter\" Pistol",
+   "Yubarev \"Mirage\" Pistol",
+   "Yubarev Pistol",
+   "Yubarev Pistol Battery (10 cap)"
+  ],
+  "BP_MISSIONREWARD_HeadHunters_MercenaryFPS_EliminateBoss": [
+   "Deadrig Shotgun Magazine (8 cap)",
+   "Dust Devil Armor Arms",
+   "Dust Devil Armor Core",
+   "Dust Devil Armor Legs",
+   "Manticore Helmet",
+   "Ravager-212 Twin Shotgun",
+   "Ravager-212 Twin Shotgun Magazine (16 cap)",
+   "Ripper \"Sunblock\" SMG"
+  ],
+  "BP_MISSIONREWARD_HeadHunters_MercenaryFPS_EliminateSpecific_RegionAB": [
+   "Coda \"Big Boss\" Pistol",
+   "Coda \"Nighthawk\" Pistol",
+   "Coda Pistol",
+   "Coda Pistol Magazine (6 cap)",
+   "Morozov-SH Arms",
+   "Morozov-SH Core",
+   "Morozov-SH Helmet",
+   "Morozov-SH Legs",
+   "Scalpel Sniper Rifle",
+   "Scalpel Sniper Rifle Magazine (12 cap)"
+  ],
+  "BP_MISSIONREWARD_HeadHunters_MercenaryFPS_EliminateSpecific_RegionCD": [
+   "Devastator \"Midnight\" Shotgun",
+   "Devastator \"Warhawk\" Shotgun",
+   "Devastator Shotgun",
+   "Devastator Shotgun Battery (12 cap)",
+   "Morozov-SH Arms Thule",
+   "Morozov-SH Core Thule",
+   "Morozov-SH Helmet Thule",
+   "Morozov-SH Legs Thule"
+  ],
+  "BP_MISSIONREWARD_IDS_RecoverEncryptedData": [
+   "Pulse \"Blacklist\" Pistol",
+   "Pulse Laser Pistol Battery (60 Cap)",
+   "Quartz \"Black Op\" Energy SMG",
+   "Quartz Energy SMG",
+   "Quartz Energy SMG Battery (45 cap)",
+   "Testudo Arms",
+   "Testudo Arms Clanguard",
+   "Testudo Backpack",
+   "Testudo Core",
+   "Testudo Core Clanguard",
+   "Testudo Helmet",
+   "Testudo Helmet Clanguard",
+   "Testudo Legs",
+   "Testudo Legs Clanguard"
+  ],
+  "BP_MISSIONREWARD_InterSec_DefendShip": [
+   "Pulse \"Rouge\" Pistol",
+   "Pulse Laser Pistol Battery (60 Cap)",
+   "Testudo Arms Combustion",
+   "Testudo Backpack Combustion",
+   "Testudo Core Combustion",
+   "Testudo Helmet Combustion",
+   "Testudo Legs Combustion"
+  ],
+  "BP_MISSIONREWARD_InterSec_Patrol": [
+   "Quartz \"Deadfall\" Energy SMG",
+   "Quartz \"Lumen\" Energy SMG",
+   "Quartz Energy SMG Battery (45 cap)",
+   "Testudo Arms Nightveil",
+   "Testudo Arms Turfwar",
+   "Testudo Backpack Nightveil",
+   "Testudo Backpack Turfwar",
+   "Testudo Core Nightveil",
+   "Testudo Core Turfwar",
+   "Testudo Helmet Nightveil",
+   "Testudo Helmet Turfwar",
+   "Testudo Legs Nightveil",
+   "Testudo Legs Turfwar"
+  ],
+  "BP_MISSIONREWARD_InterSec_ResourceGathering": [
+   "Pulse Laser Pistol",
+   "Pulse Laser Pistol Battery (60 Cap)",
+   "Testudo Arms Earthshake",
+   "Testudo Backpack Earthshake",
+   "Testudo Core Earthshake",
+   "Testudo Helmet Earthshake",
+   "Testudo Legs Earthshake"
+  ],
+  "BP_MISSIONREWARD_NorthRockFPSKill_EliminateBoss": [
+   "Defiance Arms Tactical",
+   "Defiance Core Tactical",
+   "Defiance Helmet Tactical",
+   "Defiance Legs Tactical",
+   "F55 LMG",
+   "F55 LMG Magazine (150 cap)",
+   "LH86 Pistol",
+   "Lynx Arms",
+   "Lynx Core",
+   "Lynx Legs",
+   "Oracle Helmet"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_07": [
+   "EE08 (8x Telescopic)",
+   "EE16 (16x Telescopic)",
+   "PT1 (1x Holographic)"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_09": [
+   "Morozov-SH Arms Snowdrift",
+   "Morozov-SH Core Snowdrift",
+   "Morozov-SH Helmet Snowdrift",
+   "Morozov-SH Legs Snowdrift"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_10": [
+   "FieldLite Flashlight Yellow",
+   "Lux Flashlight",
+   "Sion Compensator1",
+   "Sion Compensator2",
+   "Sion Compensator3"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_11": [
+   "Emod Stabilizer1",
+   "Emod Stabilizer2",
+   "Myers (4x Telescopic)",
+   "OT4-RF (4x Telescopic)",
+   "Touchstone (8x Monitor)"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_12": [
+   "Gamma Plus (3x Holographic)",
+   "RD-1 Jaeger (1x Red Dot)",
+   "TS-25 Basara (2.5x Telescopic)",
+   "Tracer Laser Pointer Green",
+   "Tracer Laser Pointer Orange"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_25": [
+   "Argus Helmet Red/Silver",
+   "TrueDef-Pro Arms Red/Silver"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_26": [
+   "TrueDef-Pro Core Red/Silver",
+   "TrueDef-Pro Legs Red/Silver"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_27": [
+   "Stoic Suppressor1",
+   "Stoic Suppressor2",
+   "Stoic Suppressor3"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_35": [
+   "Veil Flash Hider1",
+   "Veil Flash Hider2",
+   "Veil Flash Hider3"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_36": [
+   "Hellion \"Adder Camo\" Pistol",
+   "Hellion \"Copse Camo\" Pistol",
+   "Hellion \"Dire Camo\" Pistol",
+   "Hellion \"Esquire\" Pistol",
+   "Hellion \"Goodnite\" Pistol",
+   "Hellion \"Primetime\" Pistol",
+   "Hellion \"Urban Camo\" Pistol",
+   "Hellion Pistol",
+   "Hellion Pistol Plasma Round"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_37": [
+   "Model-K2 \"Adder Camo\" Rifle",
+   "Model-K2 \"Copse Camo\" Rifle",
+   "Model-K2 \"Dark Gray\" Rifle",
+   "Model-K2 \"Dark Matter\" Rifle",
+   "Model-K2 \"Dire Camo\" Rifle",
+   "Model-K2 \"Metallic Gray\" Rifle",
+   "Model-K2 \"Red and Black\" Rifle",
+   "Model-K2 \"Urban Camo\" Rifle",
+   "Model-K2 Rifle",
+   "Model-K2 Rifle Battery (40 cap)"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_38": [
+   "Verdict \"Adder Camo\" LMG",
+   "Verdict \"Barricade\" LMG",
+   "Verdict \"Copse Camo\" LMG",
+   "Verdict \"Derivation\" LMG",
+   "Verdict \"Dire Camo\" LMG",
+   "Verdict \"Memoir\" LMG",
+   "Verdict \"Rancor\" LMG",
+   "Verdict \"Urban Camo\" LMG",
+   "Verdict LMG",
+   "Verdict LMG Battery (75 cap)"
+  ],
+  "BP_MISSIONREWARD_NYX_Missionboard_39": [
+   "Arrowhead \"Voyager\" Sniper Rifle",
+   "Devastator \"Voyager\" Shotgun",
+   "FSK-8 \"Ghost\" Combat Knife",
+   "GP-33 MOD \"Ashfall\" Grenade Launcher",
+   "LH86 \"Voyager\" Pistol",
+   "Venture Arms \"Rust Society\"",
+   "Venture Core \"Rust Society\"",
+   "Venture Helmet \"Rust Society\"",
+   "Venture Legs \"Rust Society\"",
+   "Venture Undersuit \"Rust Society\""
+  ],
+  "BP_MISSIONREWARD_Rayari_RecoverItem_HathorLoot": [
+   "Pulse \"Blacklist\" Pistol",
+   "Pulse \"Rouge\" Pistol",
+   "Pulse Laser Pistol",
+   "Pulse Laser Pistol Battery (60 Cap)",
+   "Quartz \"Black Op\" Energy SMG",
+   "Quartz \"Deadfall\" Energy SMG",
+   "Quartz \"Lumen\" Energy SMG",
+   "Quartz Energy SMG",
+   "Quartz Energy SMG Battery (45 cap)"
+  ],
+  "BP_MISSIONREWARD_Rayari_RecoverItem_Irradiated": [
+   "Prism \"Bonedust\" Laser Shotgun",
+   "Prism \"Deep Sea\" Laser Shotgun",
+   "Prism \"Firesteel\" Laser Shotgun",
+   "Prism Laser Shotgun",
+   "Prism Laser Shotgun Battery (20 cap)",
+   "Siebe Helmet",
+   "Stirling Exploration Suit"
+  ],
+  "BP_MISSIONREWARD_RDC_Boss": [
+   "Monde Arms Crimson Camo",
+   "Monde Arms Daimyo",
+   "Monde Core Crimson Camo",
+   "Monde Core Daimyo",
+   "Monde Helmet Crimson Camo",
+   "Monde Helmet Daimyo",
+   "Monde Legs Crimson Camo",
+   "Monde Legs Daimyo",
+   "R97 \"Scorched\" Shotgun",
+   "R97 Shotgun",
+   "R97 Shotgun Magazine (18 cap)"
+  ],
+  "BP_MISSIONREWARD_RDC_Exclusive": [
+   "Monde Arms Delta Camo",
+   "Monde Arms Hemlock Camo",
+   "Monde Core Delta Camo",
+   "Monde Core Hemlock Camo",
+   "Monde Helmet Delta Camo",
+   "Monde Helmet Hemlock Camo",
+   "Monde Legs Delta Camo",
+   "Monde Legs Hemlock Camo",
+   "R97 \"Kismet\" Shotgun",
+   "R97 \"Righteous\" Shotgun",
+   "R97 Shotgun Magazine (18 cap)"
+  ],
+  "BP_MISSIONREWARD_RDC_Generic": [
+   "Monde Arms",
+   "Monde Arms Hiro",
+   "Monde Core",
+   "Monde Core Hiro",
+   "Monde Helmet",
+   "Monde Helmet Hiro",
+   "Monde Legs",
+   "Monde Legs Hiro",
+   "R97 Shotgun",
+   "R97 Shotgun Magazine (18 cap)"
+  ],
+  "BP_MISSIONREWARD_Shubin_ResourceGathering_FPSMining_Pyro": [
+   "Arclight \"Desert Shadow\" Pistol",
+   "Arclight \"Herrero\" Pistol",
+   "Arclight Pistol Battery (30 cap)",
+   "Novikov Exploration Suit",
+   "Novikov Helmet",
+   "Pembroke Exploration Suit",
+   "Pembroke Helmet"
+  ],
+  "BP_MISSIONREWARD_Shubin_ResourceGathering_FPSMining_Stanton": [
+   "Arclight \"Midnight\" Pistol",
+   "Arclight Pistol Battery (30 cap)",
+   "Strata Arms",
+   "Strata Core",
+   "Strata Helmet Shooting Star",
+   "Strata Legs"
+  ],
+  "BP_MISSIONREWARD_Shubin_ResourceGathering_ShipMining_PyroNyx": [
+   "Arclight \"Stormfall\" Pistol",
+   "Arclight Pistol",
+   "Arclight Pistol Battery (30 cap)",
+   "Horizon Helmet",
+   "Venture Arms",
+   "Venture Core",
+   "Venture Legs"
+  ],
+  "BP_MISSIONREWARD_Shubin_ResourceGathering_ShipMining_Stanton": [
+   "Arclight \"Nightstalker\" Pistol",
+   "Arclight \"Warhawk\" Pistol",
+   "Arclight Pistol Battery (30 cap)",
+   "Aril Arms",
+   "Aril Core",
+   "Aril Helmet",
+   "Aril Legs"
+  ],
+  "BP_MISSIONREWARD_SuperHeavy": [
+   "BUL-H4 Armor",
+   "BUL-H4 Helmet",
+   "H4-PBF Ammo Carrier"
+  ],
+  "BP_MISSIONREWARD_VaughnGenerator_EliminateBoss": [
+   "Carnifex Armor Core",
+   "Carnifex Armor Legs",
+   "Citadel Arms Base",
+   "Citadel Core Base",
+   "Citadel Legs Base",
+   "Fortifier Helmet Base",
+   "Pulverizer LMG",
+   "Pulverizer LMG Magazine (120 Cap)",
+   "Tripledown Pistol",
+   "Tripledown Pistol Magazine (12 Cap)"
+  ],
+  "BP_MISSIONREWARD_VaughnGenerator_EliminateSpecific": [
+   "Badami Helmet",
+   "Deadrig Shotgun",
+   "Deadrig Shotgun Magazine (8 cap)",
+   "Killshot Rifle",
+   "Killshot Rifle Magazine (45 Cap)",
+   "Overlord Arms Supernova",
+   "Overlord Core Supernova",
+   "Overlord Helmet Supernova",
+   "Overlord Legs Supernova",
+   "Piecemeal Armor Arms",
+   "Piecemeal Armor Core",
+   "Piecemeal Armor Legs"
+  ]
  }
 }
