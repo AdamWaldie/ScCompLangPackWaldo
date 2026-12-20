@@ -308,7 +308,7 @@ def build(stock_path: Path, variant: str) -> tuple[IniFile, dict]:
     add_missing_items(ini, added)
     result = classify(ini)
     lower_keys = {k.lower(): k for k in ini.keys()}
-    counts = {"component": 0, "missile": 0, "bomb": 0, "short": 0, "override": 0}
+    counts = {"component": 0, "missile": 0, "bomb": 0, "short": 0, "override": 0, "reward_pool": 0}
     tagged: dict[str, str] = {}
 
     for item in result.items:
@@ -343,6 +343,8 @@ def build(stock_path: Path, variant: str) -> tuple[IniFile, dict]:
     gamedata, gamedata_status, asof = load_matching_gamedata(stock_path)
     counts["contract_title"], counts["contract_desc"] = (apply_contract_info(ini, gamedata, tagged, asof)
                                                          if gamedata else (0, 0))
+
+    counts["reward_pool"] = apply_reward_pool_names(ini, gamedata, tagged) if gamedata else 0
 
     version_key = "Frontend_PU_Version"
     stock_version = ini.get(version_key)
@@ -717,6 +719,75 @@ def apply_contract_info(ini: IniFile, gamedata: dict, tagged: dict[str, str], as
             tagged[real] = new
             descs += 1
     return titles, descs
+
+
+# --------------------------------------------------------------------------- #
+# Mission-board reward pools
+# --------------------------------------------------------------------------- #
+
+# A pool label like "Weapon Attachment" or "Armor Piece or Weapon" says nothing about what is in it.
+VAGUE_POOL_RE = re.compile(r"\b(Piece|Attachment|Scope|Weapon)\b", re.IGNORECASE)
+ARMOR_PIECES = ("Arms", "Core", "Helmet", "Legs", "Undersuit")
+ARMOR_PIECE_RE = re.compile(r"\b(" + "|".join(ARMOR_PIECES) + r")\b")
+NUMBERED_RE = re.compile(r"^(.*[A-Za-z])(\d)$")
+POOL_MAX_LEN = 100  # keep a label to about a line of the mission screen
+
+
+def _short(name: str) -> str:
+    return re.sub(r"\s*\([^)]*\)", "", name).strip()
+
+
+def pool_label(names: list[str]) -> str:
+    """Say what a reward pool holds: armour pieces grouped by set ('Morozov-SH Snowdrift Armor (Arms,
+    Core, Helmet, Legs)'), numbered variants as a range ('Sion Compensator (1-3)'), the rest as
+    'A / B / C', kept to about 100 characters with the count of the others."""
+    sets: dict[str, list[str]] = {}
+    numbered: dict[str, list[int]] = {}
+    plain: list[str] = []
+    for name in sorted(set(names)):
+        armor = ARMOR_PIECE_RE.search(name)
+        num = NUMBERED_RE.match(name)
+        if armor:
+            base = re.sub(r"\s+", " ", ARMOR_PIECE_RE.sub("", name, count=1)).strip()
+            sets.setdefault(base, []).append(armor.group(1))
+        elif num:
+            numbered.setdefault(num.group(1), []).append(int(num.group(2)))
+        else:
+            plain.append(name)
+    parts = [f"{base} Armor ({'full set' if len(pieces) >= 4 else ', '.join(sorted(pieces, key=ARMOR_PIECES.index))})"
+             for base, pieces in sets.items()]
+    parts += [f"{base} ({min(n)}-{max(n)})" if len(n) > 1 else f"{base}{n[0]}" for base, n in numbered.items()]
+    parts += plain
+    keep_detail = len(parts) <= 3  # scope magnifications and the like fit when there are few entries
+    parts = parts if keep_detail else [_short(p) if p in plain else p for p in parts]
+    shown: list[str] = []
+    for i, part in enumerate(parts):
+        rest = len(parts) - i - 1
+        tail = f" +{rest} more" if rest else ""
+        if shown and len(" / ".join(shown + [part])) + len(tail) > POOL_MAX_LEN:
+            break
+        shown.append(part)
+    extra = len(parts) - len(shown)
+    return " / ".join(shown) + (f" +{extra} more" if extra else "")
+
+
+def apply_reward_pool_names(ini: IniFile, gamedata: dict, tagged: dict[str, str]) -> int:
+    """Replace vague multi-item reward pool names (the Nyx mission board's 'Weapon Attachment',
+    'Armor Piece or Weapon') with what the pool holds, from the game data. Names that already say what
+    the pool is ('Hellion Pistol Variant or Ammo') are left alone."""
+    pools = {k.lower(): v for k, v in (gamedata.get("reward_pools") or {}).items()}
+    changed = 0
+    for key in list(ini.keys()):
+        names = pools.get(key.lower())
+        value = (ini.get(key) or "").strip()
+        if not names or not VAGUE_POOL_RE.search(value):
+            continue
+        label = pool_label(names)
+        if label and label != value:
+            ini.set(key, label)
+            tagged[key] = label
+            changed += 1
+    return changed
 
 
 CHANGES_FILE = "changes.ini"
