@@ -16,8 +16,8 @@
   },
   "fleetyards/LIVE": {
    "version": "5.0.0",
-   "build": "13468618",
-   "id": "5.0.0-live.13468618"
+   "build": "13486822",
+   "id": "5.0.0-live.13486822"
   }
  },
  "titles": {
@@ -4622,8 +4622,7 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "bhg_bounty_title_ASD_Engineering_001": {
    "bp": 12,
@@ -5655,8 +5654,7 @@
    "total": 1,
    "rep": [
     3200
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_bombingrun_VH_title_001": {
    "bp": 0,
@@ -5670,24 +5668,21 @@
    "total": 4,
    "rep": [
     200
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_bombingrun_multi_E_CFP_title_001": {
    "bp": 0,
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_bombingrun_sabotage_servers_VH_title_001": {
    "bp": 0,
    "total": 1,
    "rep": [
     3200
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_defend_xt_title_001": {
    "bp": 2,
@@ -5949,8 +5944,7 @@
    "total": 1,
    "rep": [
     75
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_sabotage_servers_H_XT_Title_001": {
    "bp": 0,
@@ -5972,8 +5966,7 @@
    "total": 1,
    "rep": [
     3200
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "headhunters_searchbody_danger_outpost_title_001": {
    "bp": 0,
@@ -6040,48 +6033,42 @@
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_title_002": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_title_003": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_title_004": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_title_005": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_title_006": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_UGF_destroy_E_title_001": {
    "bp": 0,
@@ -6123,8 +6110,7 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_UGF_eliminateall_title_001": {
    "bp": 0,
@@ -6138,16 +6124,14 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_clearcrimestat_rep_title_01": {
    "bp": 0,
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "northrock_SOO_repeat_title_001": {
    "bp": 1,
@@ -16578,8 +16562,7 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "SalvageContractor_Difficulty_Hard": {
    "bp": 0,
@@ -18963,8 +18946,7 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "bhg_bounty_desc_ASD_Engineering_001": {
    "bp": 12,
@@ -23438,56 +23420,49 @@
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_desc_002": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_desc_003": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_desc_004": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_desc_005": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_miles_capturegang_desc_006": {
    "bp": 0,
    "total": 1,
    "rep": [
     500
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_pacheco_prisonerbreak_desc_002": {
    "bp": 0,
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_UGF_destroy_E_desc_001": {
    "bp": 0,
@@ -23536,24 +23511,21 @@
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_clearcrimestat_norep_desc_01": {
    "bp": 0,
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "mg_ruto_clearcrimestat_rep_desc_01": {
    "bp": 0,
    "total": 1,
    "rep": [
     100
-   ],
-   "asof": "5.0.0"
+   ]
   },
   "northrock_SOO_repeat_desc_001": {
    "bp": 1,
